@@ -2,7 +2,7 @@ site_name: Sonic World DX Mod Documentation
 site_url: https://oakwoodwolf.github.io/swdx-mod-docs/
 theme:
   favicon: img/favicon.ico
-  logo: img/Mod.png
+  logo: img/Mod.webp
   features:
     - content.code.select
     - content.code.annotate
@@ -57,23 +57,27 @@ nav:
   - Characters:
       - "Guide":
           - "Fragmotion Animation Tutorial": Fragmotion/Animating.md
-          - "Creating Custom Costumes": Costumes/Creating.md
   - Themes:
       - "Guide":
           - "Installing": Theme/install.md
           - "Creating": Theme/creation.md
           - "Porting": Theme/porting.md
       - "File Reference":
-          - "XMLs": Theme/themes.md
+          - "Settings": Theme/themes.md
+          - "Layouts": Theme/layout.md
           - "Interface Index": Theme/Interface.md
           - "Sound Index": Theme/Sound.md
   - Stage:
-      - "Guide":
-          - "Migrating": Stage/migrating.md
       - "File Reference":
           - "Media": Stage/media.md
+  - AngelScript:
+      - "Command Reference":
+          - "Global Functions": AngelScript/globals.md
+          - "Global Enums": AngelScript/enums.md
   - Music:
       - "Custom Music": Music/music.md
+  - Debug:
+      - "Commands": Debug/commands.md
   - Discord: https://dc.railgun.works/sonicworlddx
 
 markdown_extensions:

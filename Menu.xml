@@ -1,0 +1,22 @@
+<root>
+<scene roundpos="0" music="main" background="1" showcards="1" controlstoshow="-1">
+    <Heading title="Action Stages" align="left" r="0" g="0" b="0"/>
+    <Transition outreset="left" intake="left" inreset="midin"/>
+    <Card out="out" in="in"/>
+    <Text optiononly="1" text="Play as one character" font="text3"  anchor="2" x="(w/4)+bp*s" y="(h/5)+(0*20)*s" align="1"/>
+    <Text optiononly="2" text="Play as a pair" font="text3"  anchor="2" x="(w/4)+bp*s" y="(h/5)+(0*20)*s" align="1"/>
+    <Text optiononly="3" text="Play in teams of three" font="text3"  anchor="2" x="(w/4)+bp*s" y="(h/5)+(0*20)*s" align="1"/>
+    <Text optiononly="4" text="Run through all stages in order or at random" font="text3"  anchor="2" x="(w/4)+bp*s" y="(h/5)+(0*20)*s" align="1"/>
+    <Text optiononly="5" text="Try for your best time in each unlocked act" font="text3"  anchor="2" x="(w/4)+bp*s" y="(h/5)+(0*20)*s" align="1"/>
+    <Text optiononly="6" text="Select your rival for CPU rival battles" font="text3"  anchor="2" x="(w/4)+bp*s" y="(h/5)+(0*20)*s" align="1"/>
+    <SmarterButton option="1" text="Single"      anchor="4" x="(10+bp)*s" y="(-120+(40*0))*s" small="0"/>
+    <SmarterButton option="2" text="Pairs"       anchor="4" x="(10+bp)*s" y="(-120+(40*1))*s" small="0"/>
+    <SmarterButton option="3" text="Teams"       anchor="4" x="(10+bp)*s" y="(-120+(40*2))*s" small="0"/>
+    <SmarterButton option="4" text="Marathon"    anchor="4" x="(10+bp)*s" y="(-120+(40*3))*s" small="0"/>
+    <SmarterButton option="5" text="Time Attack" anchor="4" x="(10+bp)*s" y="(-120+(40*4))*s" small="0"/>
+    <SmarterButton option="6" text="Colosseum"   anchor="4" x="(10+bp)*s" y="(-120+(40*5))*s" small="0"/>
+    <SmarterButton option="7" text="Back"        anchor="4" x="(10+bp)*s" y="(-120+(40*6))*s" small="-1"/>
+    <Preview anchor="6" y="0" x="-1*(w/4)"/>
+    <Logo anchor="5" x="0" y="-30*s"/>
+</scene>
+</root>

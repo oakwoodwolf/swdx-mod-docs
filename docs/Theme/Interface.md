@@ -51,7 +51,7 @@ File resolutions **MUST MATCH!**, otherwise errors will occur. These are all sto
 | `Race.png`              | 882x100                                         | Atlas for place indicators for the Chao Races.                                                                              |
 | `Ranks.png`             | 1792x256                                        | Atlas for the Ranks you can achieve in-game.                                                                                |
 | `RedRingBox.png`        | 500x500                                         | Box for the Red Ring interface.                                                                                             |
-| `Round.png`             | 700x700                                         | Circle for transitions in the menu.                                                                                         |
+| `Round.png`             | 700x700                                         | Circle for transitions in the menu if [Round Transition](themes.md#round-transition) is on.                                                                                     |
 | `Saving.png`            | 55x70                                           | Icon shown in the top-left of the screen when saving.                                                                       |
 | `scroll.png`            | 586x1750                                        | See [Scrolling Background](themes.md#scrolling-background). A vertically scrolling background overlaid on `background.png`. |
 | `Sky.png`               | [User defined](themes.md#background-resolution) | Background of the logo screen.                                                                                              |

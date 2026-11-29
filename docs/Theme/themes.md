@@ -22,27 +22,27 @@ A settings.xml is **REQUIRED** for a theme mod, as it is how the game recognises
 - Alters HUD placement in-game to closest match any of the following options:
 
 === "DX"
-    ![DX Hud Style](img/dx.png)
+    ![DX Hud Style](img/dx.webp)
 === "Legacy"
-    ![Legacy Hud Style](img/legacy.png)
+    ![Legacy Hud Style](img/legacy.webp)
 === "SA1"
-    ![SA1 Hud Style](img/sa1.png)
+    ![SA1 Hud Style](img/sa1.webp)
 === "SA2"
-    ![SA2 Hud Style](img/sa2.png)
+    ![SA2 Hud Style](img/sa2.webp)
 === "Heroes"
-    ![Heroes Hud Style](img/heroes.png)
+    ![Heroes Hud Style](img/heroes.webp)
 === "Shadow"
-    ![Shadow Hud Style](img/shadow.png)
+    ![Shadow Hud Style](img/shadow.webp)
 === "06"
-    ![06 Hud Style](img/06.png)
+    ![06 Hud Style](img/06.webp)
 === "Generations"
-    ![Generations Hud Style](img/generations.png)
+    ![Generations Hud Style](img/generations.webp)
 === "Forces"
-    ![Forces Hud Style](img/forces.png)
+    ![Forces Hud Style](img/forces.webp)
 === "Frontiers"
-    ![Frontiers Hud Style](img/frontiers.png)
+    ![Frontiers Hud Style](img/frontiers.webp)
 === "Classic"
-    ![Classic Hud Style](img/classic.png)
+    ![Classic Hud Style](img/classic.webp)
 
 ### Heroes Spinner
 
@@ -84,7 +84,7 @@ A settings.xml is **REQUIRED** for a theme mod, as it is how the game recognises
 
 ### Bubbles
 
-![Bubbles on the Title Screen](img/bubbles.png)
+![Bubbles on the Title Screen](img/bubbles.webp)
 
 ```xml
 <bubbles on="1" amount="6" chance="2" speed="1"/>

@@ -35,22 +35,22 @@ A stage has an Act 2 if the stage has:
 
 | No.  | Name               | Description                                      |                                    |
 | ---- | ------------------ | ------------------------------------------------ | ---------------------------------- |
-| `0`  | `normal        `   | **Get to the goal.**                             | ![Mission Icon](img/Goal.png)      |
-| `1`  | `enemy        `    | **Defeat X enemies.**                            | ![Mission Icon](img/Enemy.png)     |
-| `2`  | `ring        `     | **Collect X Rings.**                             | ![Mission Icon](img/Ring.png)      |
-| `3`  | `hunt        `     | **Find 3 Emerald Shards.**                       | ![Mission Icon](img/Shard.png)     |
-| `4`  | `gold        `     | **Defeat all golden enemies.**                   | ![Mission Icon](img/GoldEnemy.png) |
-| `5`  | `stealth        `  | **Reach the goal without being detected**        | ![Mission Icon](img/Stealth.png)   |
-| `6`  | `balloon        `  | **Pop X balloons**                               | ![Mission Icon](img/Balloon.png)   |
-| `7`  | `hub        `      | **No clear condition, intended for HUBs**        | ![Mission Icon](img/FreeRoam.png)  |
-| `8`  | `rival        `    | **Defeat all rival players.**                    | ![Mission Icon](img/Rival.png)     |
-| `9`  | `carnival        ` | **Defeat waves of enemies.**                     | ![Mission Icon](img/Carnival.png)  |
-| `10` | `boss        `     | **Defeat the boss enemy.**                       | ![Mission Icon](img/Boss.png)      |
-| `11` | `flicky        `   | **Rescue 5 Flickies and take them to the goal.** | ![Mission Icon](img/Flicky.png)    |
-| `12` | `lap        `      | **Run X laps around the stage.**                 | ![Mission Icon](img/Lap.png)       |
-| `13` | `escape        `   | **Reach the goal being chased.**                 | ![Mission Icon](img/Escape.png)    |
-| `14` | `encore        `   | **Reach the ruby** *(Reskin of normal run)*      | ![Mission Icon](img/Ruby.png)      |
-| `15` | `collect        `  | **Collect X collectibles.**                      | ![Mission Icon](img/Key.png)       |
+| `0`  | `normal        `   | **Get to the goal.**                             | ![Mission Icon](img/Goal.webp)      |
+| `1`  | `enemy        `    | **Defeat X enemies.**                            | ![Mission Icon](img/Enemy.webp)     |
+| `2`  | `ring        `     | **Collect X Rings.**                             | ![Mission Icon](img/Ring.webp)      |
+| `3`  | `hunt        `     | **Find 3 Emerald Shards.**                       | ![Mission Icon](img/Shard.webp)     |
+| `4`  | `gold        `     | **Defeat all golden enemies.**                   | ![Mission Icon](img/GoldEnemy.webp) |
+| `5`  | `stealth        `  | **Reach the goal without being detected**        | ![Mission Icon](img/Stealth.webp)   |
+| `6`  | `balloon        `  | **Pop X balloons**                               | ![Mission Icon](img/Balloon.webp)   |
+| `7`  | `hub        `      | **No clear condition, intended for HUBs**        | ![Mission Icon](img/FreeRoam.webp)  |
+| `8`  | `rival        `    | **Defeat all rival players.**                    | ![Mission Icon](img/Rival.webp)     |
+| `9`  | `carnival        ` | **Defeat waves of enemies.**                     | ![Mission Icon](img/Carnival.webp)  |
+| `10` | `boss        `     | **Defeat the boss enemy.**                       | ![Mission Icon](img/Boss.webp)      |
+| `11` | `flicky        `   | **Rescue 5 Flickies and take them to the goal.** | ![Mission Icon](img/Flicky.webp)    |
+| `12` | `lap        `      | **Run X laps around the stage.**                 | ![Mission Icon](img/Lap.webp)       |
+| `13` | `escape        `   | **Reach the goal being chased.**                 | ![Mission Icon](img/Escape.webp)    |
+| `14` | `encore        `   | **Reach the ruby** _(Reskin of normal run)_      | ![Mission Icon](img/Ruby.webp)      |
+| `15` | `collect        `  | **Collect X collectibles.**                      | ![Mission Icon](img/Key.webp)       |
 
 For ones with X, the act's `mission value` lets you set the number. In a boss mission, the value influences starting HP.
 
@@ -83,7 +83,7 @@ Additionally for collectathon, you should object mod the Collectible object to b
 
 For example, Green Hill's collectathon makes you search for Sonic 1 cartridges, so the model and icon are changed to fit.
 
-![mission icon](img/missioniconact5.png)
+![mission icon](img/missioniconact5.webp)
 
 #### Mission Modifiers
 
@@ -100,7 +100,7 @@ For example, Green Hill's collectathon makes you search for Sonic 1 cartridges, 
 - `info` is a description of the current mission
   - e.g. Get to the heat of Eggman’s Facility
 - `origin` sets what stage the game comes from as displayed in the level select. This is an integer number in the order of the icon in “origins.png” located in the base game’s interface folder.
-  ![Vanilla origins](img/Origins.png)
+  ![Vanilla origins](img/Origins.webp)
 
   - The number reads the image from left to right, top to bottom. I.e 4 is Sonic 2, 25 is Sonic Frontiers.
   - if a `originmX.png` is present in the Media folder, with X being the mission number, it will use the custom origin instead.
@@ -108,6 +108,17 @@ For example, Green Hill's collectathon makes you search for Sonic 1 cartridges, 
 
 - `music1`, `music2` `music3` Sets the name of what music tracks are in the act in the pause menu.
   - **Obsolete. Use the Music folder for this.**
+- `proficiency` shows the types best suited for the act.
+
+| No. | Proficiency                                                            |
+| --- | ---------------------------------------------------------------------- |
+| `1` | ![Speed](img/Speed.webp)                                               |
+| `2` | ![Fly](img/Fly.webp)                                                   |
+| `3` | ![Fly](img/Fly.webp) ![Speed](img/Speed.webp)                          |
+| `4` | ![Power](img/Power.webp)                                               |
+| `5` | ![Power](img/Power.webp) ![Speed](img/Speed.webp)                      |
+| `6` | ![Power](img/Power.webp) ![Fly](img/Fly.webp)                          |
+| `7` | ![Power](img/Power.webp) ![Fly](img/Fly.webp) ![Speed](img/Speed.webp) |
 
 ### Scoring Data
 
@@ -122,10 +133,10 @@ For example, Green Hill's collectathon makes you search for Sonic 1 cartridges, 
   - Getting 100% or over will give you an S rank
   - Getting 90% or over will give you an A rank
   - Getting 80% or over will give you a B rank
-  - Getting 70% or over will give you a C rank
-  - Getting 60% or over will give you a D rank
-  - Getting a 50% or over will give you an E rank
-  - Getting less than 50% will give you an F rank
+  - Getting 60% or over will give you a C rank
+  - Getting 40% or over will give you a D rank
+  - Getting 20% or over will give you an E rank
+  - Getting less than 20% will give you an F rank
 
   - This only applies to non-time ranked missions (Normal Run and Encore)
 
@@ -148,7 +159,7 @@ The benefits of this new system is that you can see the song name in the pause m
 
 ### Thumbnail.png
 
-![Thumbnail](img/thumbnail.png)
+![Thumbnail](img/thumbnail.webp)
 
 This is a 4:3 preview of the stage act, visible on the stage select or a warp ring for the stage. This is a non-transparent 400x308 image.
 
@@ -164,7 +175,7 @@ This is a 4:3 preview of the stage act, visible on the stage select or a warp ri
 
 ### Background.png
 
-![Background](img/background.png)
+![Background](img/background.webp)
 
 This is a 16:9 1920x1080 image shown as the loading screen background.
 
