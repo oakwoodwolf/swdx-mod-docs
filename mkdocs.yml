@@ -74,6 +74,10 @@ nav:
       - "Command Reference":
           - "Global Functions": AngelScript/globals.md
           - "Global Enums": AngelScript/enums.md
+      - "Type Reference":
+          - "Camera": AngelScript/camera.md
+          - "Particle and Emitter": AngelScript/particle.md
+          - "Sound": AngelScript/sound.md
   - Music:
       - "Custom Music": Music/music.md
   - Debug:

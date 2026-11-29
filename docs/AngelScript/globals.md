@@ -6,7 +6,7 @@
 
 #### Description
 
-The in-game Input handler. Use this to check inputs. All methods and parameters are read-only!
+The in-game Input handler. Use this to check inputs. All functions and parameters are read-only!
 
 #### Properties
 
@@ -25,7 +25,7 @@ The in-game Input handler. Use this to check inputs. All methods and parameters 
 | float       | CamDir                                  |
 | float       | CamPressure                             |
 
-#### Methods
+#### Functions
 
 | Type             | Name                            |
 | ---------------- | ------------------------------- |
@@ -79,7 +79,7 @@ Sqrt(Pow(input.MovAnalogX,2)+Pow(input.MovAnalogY,2))
 
 This value can be used to make a value vary based on how heavy the analog stick is pushed without worrying for direction.
 
-#### Method Descriptions
+#### Function Descriptions
 
 ##### @Input InitInput()
 
@@ -126,6 +126,10 @@ Returns a reference to the game's input system. Should be done on the constructo
 | float   | [GetDeltaTime()](#float-getdeltatime)                                                                                                  |
 | float   | [GetSecs()](#float-getsecs)                                                                                                            |
 | float   | [TimerValue()](#float-timervalue)                                                                                                      |
+| float   | [GetTimerValue()](#float-gettimervalue)                                                                                                |
+| float   | [Abs(float num)](#float-absfloat-num)                                                                                                  |
+| float   | [Min(float a, float b)](#float-minfloat-a-float-b)                                                                                     |
+| float   | [Max(float a, float b)](#float-maxfloat-a-float-b)                                                                                     |
 | int     | [PlaySound(int soundHandle)](#int-playsoundint-soundhandle)                                                                            |
 | int     | [EmitSound(int soundHandle, int pivot)](#int-emitsoundint-soundhandle-int-pivot)                                                       |
 | int     | [ChannelPlaying(int channelHandle)](#int-channelplayingint-channelhandle)                                                              |
@@ -143,6 +147,37 @@ Returns a reference to the game's input system. Should be done on the constructo
 | int     | [LoadModel(int id, int parent)](#int-loadmodelint-modelint-parent--0)                                                                  |
 | void    | [FreeEntity(int entity)](#void-freeentityint-entity)                                                                                   |
 | void    | [PositionEntity(int entity, float x, float y, float z, int global)](#void-positionentityint-entity-float-x-float-y-float-z-int-global) |
+| void    | [PositionEntity(int entity, Vector vec, int global)](#void-positionentityint-entity-vector-vec-int-global)                             |
+| void    | [ScaleEntity(int entity, float x, float y, float z, int global)](#void-scaleentityint-entity-float-x-float-y-float-z-int-global)       |
+| void    | [GetEntityPosition(int entity, int global)](#void-getentitypositionint-entity-int-global)                                             |
+| void    | [TranslateEntity(int entity, float x, float y, float z, int global)](#void-translateentityint-entity-float-x-float-y-float-z-int-global) |
+| void    | [TranslateEntity(int entity, Vector vec, int global)](#void-translateentityint-entity-vector-vec-int-global)                           |
+| void    | [MoveEntity(int entity, float x, float y, float z)](#void-moveentityint-entity-float-x-float-y-float-z)                                |
+| void    | [MoveEntity(int entity, Vector vec)](#void-moveentityint-entity-vector-vec)                                                            |
+| void    | [RotateEntity(int entity, float pitch, float yaw, float roll, int global)](#void-rotateentityint-entity-float-pitch-float-yaw-float-roll-int-global) |
+| void    | [RotateEntity(int entity, Vector vec, int global)](#void-rotateentityint-entity-vector-vec-int-global)                                |
+| void    | [TurnEntity(int entity, float pitch, float yaw, float roll, int global)](#void-turnentityint-entity-float-pitch-float-yaw-float-roll-int-global) |
+| void    | [TurnEntity(int entity, Vector vec, int global)](#void-turnentityint-entity-vector-vec-int-global)                                    |
+| float   | [GetEntityPitch(int entity, int global)](#float-getentitypitchint-entity-int-global)                                                   |
+| float   | [GetEntityYaw(int entity, int global)](#float-getentityyawint-entity-int-global)                                                       |
+| float   | [GetEntityRoll(int entity, int global)](#float-getentityrollint-entity-int-global)                                                     |
+| float   | [GetEntityX(int entity, int global)](#float-getentityxint-entity-int-global)                                                           |
+| float   | [GetEntityY(int entity, int global)](#float-getentityyint-entity-int-global)                                                           |
+| float   | [GetEntityZ(int entity, int global)](#float-getentityzint-entity-int-global)                                                           |
+| void    | [PointEntity(int entity1, int entity2, float speed, int yawonly)](#void-pointentityint-entity1-int-entity2-float-speed-int-yawonly) |
+| int     | [GetBone(int entity, int name)](#int-getboneint-entity-int-name)                                                                       |
+| void    | [AnimateEntity(int entity, int sequence, int mode, float speed, float lerp)](#void-animateentityint-entity-int-sequence-int-mode-float-speed-float-lerp) |
+| int     | [IsAnimating(int entity)](#int-isanimatingint-entity)                                                                                  |
+| int     | [SetCameraAnimation(int path)](#int-setcameraanimationint-path)                                                                        |
+| void    | [SetCameraOverride(int value)](#void-setcameraoverrideint-value)                                                                       |
+| int     | [GetCameraOverride()](#int-getcameraoverride)                                                                                          |
+| void    | [ShakeCamera(float time)](#void-shakecamerafloat-time)                                                                                 |
+| void    | [AlignEntityToVector(int entity, Vector align, int axis, float amount)](#void-alignentitytovectorint-entity-vector-align-int-axis-float-amount) |
+| void    | [AlignEntityToVector(int entity, float x, float y, float z, int axis, float amount)](#void-alignentitytovectorint-entity-float-x-float-y-float-z-int-axis-float-amount) |
+| float   | [PickedX()](#float-pickedx)                                                                                                            |
+| float   | [PickedY()](#float-pickedy)                                                                                                            |
+| float   | [PickedZ()](#float-pickedz)                                                                                                            |
+| float   | [DrawControlTip(int tip, int action, int gap, int hold)](#float-drawcontroltipint-tip-int-action-int-gap-int-hold)                    |
 | float   | [GetEntityDistance(int entity1, int entity2)](#float-getentitydistanceint-entity1-int-entity2)                                         |
 | float   | [Cos(float angle)](#float-cosfloat-angle)                                                                                              |
 | float   | [Sin(float angle)](#float-sinfloat-angle)                                                                                              |
@@ -433,6 +468,10 @@ This is used internally for decrementing any timers. if making your own timers i
     sampleTimer-=1*GetDeltaTime();
 ```
 
+#### float GetTimerValue()
+
+Returns the global timer value used internally by the game. This is generally the frame-independent seconds value, and is primarily intended for game-system timers. Use this to subtract or add to timers read by the game.
+
 ### Audio
 
 #### int PlaySound(int soundHandle)
@@ -661,7 +700,22 @@ Positions an entity in world space. `global` is an optional parameter, defaultin
 
 Translates an entity from its original position disregarding its rotation. `global` is an optional parameter, defaulting to 1. Setting it to 0 positions the entity relative to its parent's position.
 
-#### void MoveEntity(int entity, Vector vec, int global)
+#### void TranslateEntity(int entity, float x, float y, float z, int global)
+
+```c
+    int shield = LoadModel(Mesh_ShieldCyber);
+    //spawns at origin as no parent is specified
+    TranslateEntity(shield,100,66,1000);
+    // shield is now positioned at 100,66,1000
+    RotateEntity(shield, 0,90,0);
+    //shield is now rotated 90 degrees.
+    TranslateEntity(shield, 100,66,1000);
+    // shield is now positioned at 200,132,2000
+```
+
+Translates an entity from its original position disregarding its rotation. `global` is an optional parameter, defaulting to 1. Setting it to 0 positions the entity relative to its parent's position.
+
+#### void MoveEntity(int entity, Vector vec)
 
 ```c
     Vector @posVec = Vector(100,66,1000);
@@ -675,7 +729,22 @@ Translates an entity from its original position disregarding its rotation. `glob
     // shield is now positioned at 1100,132,900
 ```
 
-Moves an entity from its original position disregarding its position, so a positive z axis would move an object forward relative to its own rotation. `global` is an optional parameter, defaulting to 1. Setting it to 0 positions the entity relative to its parent's position.
+Moves an entity from its original position disregarding its position, so a positive z axis would move an object forward relative to its own rotation.
+
+#### void MoveEntity(int entity, float x, float y, float z)
+
+```c
+    int shield = LoadModel(Mesh_ShieldCyber);
+    //spawns at origin as no parent is specified
+    MoveEntity(shield, 100,66,1000);
+    // shield is now positioned at 100,66,1000
+    RotateEntity(shield, 0,90,0);
+    //shield is now rotated 90 degrees.
+    MoveEntity(shield, 100,66,1000);
+    // shield is now positioned at 1100,132,900
+```
+
+Moves an entity from its original position disregarding its position, so a positive z axis would move an object forward relative to its own rotation.
 
 #### void FreeEntity(int entity)
 
@@ -699,7 +768,158 @@ WARNING. Make sure its children are not accessed later in the code, as it will c
 
 Returns the distance between two pivots.
 
+#### void PointEntity(int entity1, int entity2, float speed, int yawonly)
+
+Points `entity1` smoothly toward `entity2`. `speed` controls the turn rate and `yawonly` set to `1` limits the operation to yaw; set it to `0` to point in all axes.
+
+```c++
+    PointEntity(creature, player.obj.entity, 5.0, 1);
+```
+
+#### void ScaleEntity(int entity, float x, float y, float z, int global)
+
+Scales an entity by the supplied x, y, and z factors. `global` defaults to `1`; set it to `0` to use local scaling.
+
+#### void GetEntityPosition(int entity, int global)
+
+Gets the entity's position. `global` defaults to `1`; set it to `0` to get the position relative to the entity's parent.
+
+#### void RotateEntity(int entity, float pitch, float yaw, float roll, int global)
+
+Sets an entity's pitch, yaw, and roll. `global` defaults to `1`; set it to `0` to rotate relative to the parent.
+
+#### void RotateEntity(int entity, Vector vec, int global)
+
+Sets an entity's rotation using a Vector. `global` defaults to `1`; set it to `0` to rotate relative to the parent.
+
+#### void TurnEntity(int entity, float pitch, float yaw, float roll, int global)
+
+Rotates an entity by the supplied pitch, yaw, and roll offsets. `global` defaults to `1`; set it to `0` for a local turn.
+
+#### void TurnEntity(int entity, Vector vec, int global)
+
+Rotates an entity by the offsets in `vec`. `global` defaults to `1`; set it to `0` for a local turn.
+
+#### float GetEntityPitch(int entity, int global)
+
+Returns the entity's pitch. `global` defaults to `1`; set it to `0` to get the local pitch.
+
+#### float GetEntityYaw(int entity, int global)
+
+Returns the entity's yaw. `global` defaults to `1`; set it to `0` to get the local yaw.
+
+#### float GetEntityRoll(int entity, int global)
+
+Returns the entity's roll. `global` defaults to `1`; set it to `0` to get the local roll.
+
+#### float GetEntityX(int entity, int global)
+
+Returns the entity's X position. `global` defaults to `1`; set it to `0` to get the local position.
+
+#### float GetEntityY(int entity, int global)
+
+Returns the entity's Y position. `global` defaults to `1`; set it to `0` to get the local position.
+
+#### float GetEntityZ(int entity, int global)
+
+Returns the entity's Z position. `global` defaults to `1`; set it to `0` to get the local position.
+
+#### int GetBone(int entity, int name)
+
+```c
+{
+  myBone = GetBone(player.obj.mesh, to_b3d_str("handR"));
+  Vector @pos = Vector(GetEntityX(myBone),GetEntityY(myBone),GetEntityZ(myBone));
+}
+```
+
+Returns the child entity handle matching the bone name. This can let you move that bone or create anything using its information. `to_b3d_str` must wrap the string.
+
+#### void AnimateEntity(int entity, int sequence, int mode, float speed, float lerp)
+
+Starts or changes the entity animation. `sequence` selects the animation id, `mode` uses a [Playback value](), `speed` is in frames per second, and `lerp` controls the transition amount.
+
+#### int IsAnimating(int entity)
+
+Returns `1` while the entity is animating, or `0` otherwise. Can be used to only make a sound/trigger an event once the animation finishes.
+
+#### int SetCameraAnimation(int path)
+
+Loads and plays an animated camera mesh relative to the current stage's `path`. This is a string converted via `to_b3d_str`. Returns the animation entity handle, `-1` if the filepath is invalid, or `0` if the file cannot be loaded.
+
+#### void SetCameraOverride(int value)
+
+When `value` is `1`, enables camera override mode. When `0`, restores the camera to the stage root.
+
+#### int GetCameraOverride()
+
+Returns `1` while camera override is enabled, or `0` otherwise.
+
+#### void ShakeCamera(float time)
+
+Shakes the active camera for `time` seconds.
+
+#### void AlignEntityToVector(int entity, Vector align, int axis, float amount)
+
+Aligns the entity toward `align`. `axis` selects the entity axis to align and `amount` controls how strongly the alignment is applied.
+
+#### void AlignEntityToVector(int entity, float x, float y, float z, int axis, float amount)
+
+Aligns the entity toward the vector `(x, y, z)`. `axis` selects the entity axis to align and `amount` controls how strongly the alignment is applied.
+
+#### float PickedX()
+
+Returns the x coordinate of the most recently picked point from Player's raycast.
+
+#### float PickedY()
+
+Returns the y coordinate of the most recently picked point from Player's raycast.
+
+#### float PickedZ()
+
+Returns the z coordinate of the most recently picked point from Player's raycast.
+
+#### float DrawControlTip(int tip, int action, int gap, int hold)
+
+```c++
+    void ControlTip(Player @player, int start, int tipType) {
+        int i = start;
+        if (player.motion.grounded == 1.0) {
+            i = DrawControlTip(to_b3d_str("Super Peelout"), BUTTON_SKILL1, i, 1);
+        }
+        else {
+            i = DrawControlTip(to_b3d_str("Drop Dash"), BUTTON_SKILL1, i, 1);
+        }
+    }
+```
+
+Draws a control-tip button and returns the next vertical gap position. `tip` is converted to the displayed text, `action` selects the button icon, `gap` adjusts the tip position, and `hold` optionally controls held-button display.
+
 ### Math
+
+#### float Abs(`float num`)
+
+```c++
+    float distance = Abs(-12.5); // 12.5
+```
+
+Returns the absolute value of `num`.
+
+#### float Min(`float a, float b`)
+
+```c++
+    float value = Min(10.0, 4.0); // 4.0
+```
+
+Returns the smaller of `a` and `b`.
+
+#### float Max(`float a, float b`)
+
+```c++
+    float value = Max(10.0, 4.0); // 10.0
+```
+
+Returns the larger of `a` and `b`.
 
 #### float Cos(`float angle`)
 
