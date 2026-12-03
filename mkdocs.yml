@@ -76,6 +76,7 @@ nav:
           - "Global Enums": AngelScript/enums.md
       - "Type Reference":
           - "Camera": AngelScript/camera.md
+          - "Player": AngelScript/player.md
           - "Particle and Emitter": AngelScript/particle.md
           - "Sound": AngelScript/sound.md
   - Music:
