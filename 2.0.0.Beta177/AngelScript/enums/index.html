@@ -1,0 +1,5454 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="These can be used instead of integers in many functions to make your code more human-readable, and to future-proof your values in case of future versions.">
+      
+      
+      
+        <link rel="canonical" href="https://oakwoodwolf.github.io/swdx-mod-docs/2.0.0.Beta177/AngelScript/enums/">
+      
+      
+        <link rel="prev" href="../globals/">
+      
+      
+        <link rel="next" href="../camera/">
+      
+      
+      <link rel="icon" href="../../img/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.44">
+    
+    
+      
+        <title>Global Enums - Sonic World DX Mod Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.0253249f.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#enums" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+      <div data-md-color-scheme="default" data-md-component="outdated" hidden>
+        
+      </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Sonic World DX Mod Documentation" class="md-header__button md-logo" aria-label="Sonic World DX Mod Documentation" data-md-component="logo">
+      
+  <img src="../../img/Mod.webp" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Sonic World DX Mod Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Global Enums
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="purple"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="purple"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="purple"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+    
+    
+      
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../.." class="md-tabs__link">
+          
+  
+  Home
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../Fragmotion/Animating/" class="md-tabs__link">
+          
+  
+  Characters
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../Theme/install/" class="md-tabs__link">
+          
+  
+  Themes
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../Stage/media/" class="md-tabs__link">
+          
+  
+  Stage
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+    
+  
+  
+    
+    
+      
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../globals/" class="md-tabs__link">
+          
+  
+  AngelScript
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../Music/music/" class="md-tabs__link">
+          
+  
+  Music
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../Debug/commands/" class="md-tabs__link">
+          
+  
+  Debug
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="https://dc.railgun.works/sonicworlddx" class="md-tabs__link">
+        
+  
+    
+  
+  Discord
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Sonic World DX Mod Documentation" class="md-nav__button md-logo" aria-label="Sonic World DX Mod Documentation" data-md-component="logo">
+      
+  <img src="../../img/Mod.webp" alt="logo">
+
+    </a>
+    Sonic World DX Mod Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Home
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            Home
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_1" id="__nav_1_1_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Introduction
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_1_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_1">
+            <span class="md-nav__icon md-icon"></span>
+            Introduction
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Welcome
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../modsxml/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Mod Organization
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Characters
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            Characters
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_1" id="__nav_2_1_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Guide
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1">
+            <span class="md-nav__icon md-icon"></span>
+            Guide
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Fragmotion/Animating/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Fragmotion Animation Tutorial
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Themes
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            Themes
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Guide
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            Guide
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Theme/install/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Installing
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Theme/creation/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Creating
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Theme/porting/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Porting
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    File Reference
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            File Reference
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Theme/themes/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Settings
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Theme/layout/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Layouts
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Theme/Interface/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Interface Index
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Theme/Sound/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Sound Index
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Stage
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            Stage
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_1" id="__nav_4_1_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    File Reference
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_1">
+            <span class="md-nav__icon md-icon"></span>
+            File Reference
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Stage/media/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Media
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  <span class="md-ellipsis">
+    AngelScript
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            AngelScript
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_5_1" id="__nav_5_1_label" tabindex="">
+            
+  
+  <span class="md-ellipsis">
+    Command Reference
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5_1">
+            <span class="md-nav__icon md-icon"></span>
+            Command Reference
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../globals/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Global Functions
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    Global Enums
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    Global Enums
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#sound" class="md-nav__link">
+    <span class="md-ellipsis">
+      Sound
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#primitivetype" class="md-nav__link">
+    <span class="md-ellipsis">
+      PrimitiveType
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playback" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playback
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mesh" class="md-nav__link">
+    <span class="md-ellipsis">
+      Mesh
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#button" class="md-nav__link">
+    <span class="md-ellipsis">
+      Button
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playanim" class="md-nav__link">
+    <span class="md-ellipsis">
+      PlayAnim
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#volumetype" class="md-nav__link">
+    <span class="md-ellipsis">
+      VolumeType
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#bombenum" class="md-nav__link">
+    <span class="md-ellipsis">
+      BombEnum
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#actions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Actions
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="">
+            
+  
+  <span class="md-ellipsis">
+    Type Reference
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
+            <span class="md-nav__icon md-icon"></span>
+            Type Reference
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../camera/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Camera
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../player/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Player
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../particle/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Particle and Emitter
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sound/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Sound
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Music
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            Music
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Music/music/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Custom Music
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Debug
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            Debug
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Debug/commands/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Commands
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://dc.railgun.works/sonicworlddx" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Discord
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+<h1 id="enums">Enums</h1>
+<p>These can be used instead of integers in many functions to make your code more human-readable, and to future-proof your values in case of future versions.</p>
+<h2 id="sound">Sound</h2>
+<p>The sound enum is the same as the sound's filename, without the <code>.ogg</code>, and prefixed with <code>Sound_</code>. i.e. <code>9</code> and <code>Sound_1Up</code> are both the same values.
+For the filenames, see the <a href="/swdx-mod-docs/Theme/Sound/">Sound Reference</a></p>
+<h2 id="primitivetype">PrimitiveType</h2>
+<p>Made to work for <a href="../globals/#int-createprimitiveint-primitiveint-parent--0">CreatePrimitive</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Enum</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PrimitiveType_Sphere</td>
+<td>A Sphere with 16 segments</td>
+</tr>
+<tr>
+<td>PrimitiveType_Cylinder</td>
+<td>A capped Cylinder with 16 segments</td>
+</tr>
+<tr>
+<td>PrimitiveType_Tube</td>
+<td>An uncapped Cylinder with 16 segments</td>
+</tr>
+<tr>
+<td>PrimitiveType_Cube</td>
+<td>A cube</td>
+</tr>
+<tr>
+<td>PrimitiveType_Cone</td>
+<td>A capped Cone with 16 segments</td>
+</tr>
+<tr>
+<td>PrimitiveType_Quad</td>
+<td>A flat plane</td>
+</tr>
+</tbody>
+</table>
+<h2 id="playback">Playback</h2>
+<p>Used to determine the LoopType for animating.</p>
+<table>
+<thead>
+<tr>
+<th>Enum</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Playback_Stop</td>
+<td>Stops animation playback</td>
+</tr>
+<tr>
+<td>Playback_Loop</td>
+<td>Loops the animation when the animation is finished</td>
+</tr>
+<tr>
+<td>Playback_PingPong</td>
+<td>Reverses the animationn when the animation is finished.</td>
+</tr>
+<tr>
+<td>Playback_OneShot</td>
+<td>Stops animation playback when the animation is finished</td>
+</tr>
+</tbody>
+</table>
+<h2 id="mesh">Mesh</h2>
+<p>Made for work for LoadModel. Enums in all capitals is used to count totals in a category for <code>for</code> loops.</p>
+<p>Paths are NOT necessary for LoadModel, but are useful for Object Modding to change the appearance of the mesh for a specific theme/stage.</p>
+<p>All model paths are B3D, and end with the extension <code>.b3d</code></p>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Path</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mesh_Empty</td>
+<td><code>Objects/Empty</code></td>
+</tr>
+<tr>
+<td>Mesh_Quad</td>
+<td><code>Objects/Quad</code></td>
+</tr>
+<tr>
+<td>Mesh_Spark</td>
+<td><code>Objects/Shields/SlideSpark</code></td>
+</tr>
+<tr>
+<td>Mesh_GrindSpark</td>
+<td><code>Objects/GrindSpark</code></td>
+</tr>
+<tr>
+<td>Mesh_OmoLap</td>
+<td><code>Objects/Wisps/OmoLap</code></td>
+</tr>
+<tr>
+<td>Mesh_JumpBall</td>
+<td><code>Objects/Shields/JumpBall</code></td>
+</tr>
+<tr>
+<td>Mesh_Stomp</td>
+<td><code>Objects/Shields/Stomp</code></td>
+</tr>
+<tr>
+<td>Mesh_StompTrail</td>
+<td><code>Objects/Shields/Stomp2</code></td>
+</tr>
+<tr>
+<td>Mesh_Forth</td>
+<td><code>Objects/Shields/Forth</code></td>
+</tr>
+<tr>
+<td>Mesh_Razer</td>
+<td><code>Objects/Shields/Razer</code></td>
+</tr>
+<tr>
+<td>Mesh_Cube</td>
+<td><code>Objects/Shields/Cube</code></td>
+</tr>
+<tr>
+<td>Mesh_Ice</td>
+<td><code>Objects/Shields/Ice</code></td>
+</tr>
+<tr>
+<td>Mesh_BoostBarrier</td>
+<td><code>Objects/Shields/BoostBarrier</code></td>
+</tr>
+<tr>
+<td>Mesh_RealJumpball</td>
+<td><code>Objects/Shields/RealjumpBall</code></td>
+</tr>
+<tr>
+<td>Mesh_ShieldCyber</td>
+<td><code>Objects/Shields/Monitor/ShieldCyber</code></td>
+</tr>
+<tr>
+<td>Mesh_ShieldNormal</td>
+<td><code>Objects/Shields/Monitor/ShieldNormal</code></td>
+</tr>
+<tr>
+<td>Mesh_ShieldInsta</td>
+<td><code>Objects/Shields/InstaShield</code></td>
+</tr>
+<tr>
+<td>Mesh_ShieldFlame</td>
+<td><code>Objects/Shields/Monitor/ShieldFlame</code></td>
+</tr>
+<tr>
+<td>Mesh_ShieldBubble</td>
+<td><code>Objects/Shields/Monitor/ShieldBubble</code></td>
+</tr>
+<tr>
+<td>Mesh_ShieldThunder</td>
+<td><code>Objects/Shields/Monitor/ShieldThunder</code></td>
+</tr>
+<tr>
+<td>Mesh_ShieldEarth</td>
+<td><code>Objects/Shields/Monitor/ShieldEarth</code></td>
+</tr>
+<tr>
+<td>Mesh_SuperShield</td>
+<td><code>Objects/Shields/SuperShield</code></td>
+</tr>
+<tr>
+<td>Mesh_Board</td>
+<td><code>Objects/Monitors/Board</code></td>
+</tr>
+<tr>
+<td>Mesh_Glider</td>
+<td><code>Objects/Monitors/Glider</code></td>
+</tr>
+<tr>
+<td>Mesh_Bike</td>
+<td><code>Objects/Monitors/Bike</code></td>
+</tr>
+<tr>
+<td>Mesh_BikeNac</td>
+<td><code>Objects/Monitors/BikeSpc</code></td>
+</tr>
+<tr>
+<td>Mesh_Kart</td>
+<td><code>Objects/Monitors/Kart</code></td>
+</tr>
+<tr>
+<td>Mesh_Bobsleigh</td>
+<td><code>Objects/Monitors/Bobsleigh</code></td>
+</tr>
+<tr>
+<td>Mesh_PhantomBarrier</td>
+<td><code>Objects/Shields/PhantomBarrier</code></td>
+</tr>
+<tr>
+<td>Mesh_DemoBarrier</td>
+<td><code>Objects/Shields/KnucklesDemo</code></td>
+</tr>
+<tr>
+<td>Mesh_Tornado1</td>
+<td><code>Objects/Monitors/Tornado</code></td>
+</tr>
+<tr>
+<td>Mesh_Tornado2</td>
+<td><code>Objects/Monitors/Tornado2</code></td>
+</tr>
+<tr>
+<td>Mesh_Cyclone</td>
+<td><code>Objects/Monitors/Cyclone</code></td>
+</tr>
+<tr>
+<td>Mesh_Scanner</td>
+<td><code>Objects/Shields/Scanner</code></td>
+</tr>
+<tr>
+<td>Mesh_BlackShield1</td>
+<td><code>Objects/Shields/BlackShield1</code></td>
+</tr>
+<tr>
+<td>Mesh_BlackShield2</td>
+<td><code>Objects/Shields/BlackShield2</code></td>
+</tr>
+<tr>
+<td>Mesh_Flower</td>
+<td><code>Objects/Bombs/Flower</code></td>
+</tr>
+<tr>
+<td>Mesh_CannonShot</td>
+<td><code>Objects/Bombs/cannonshot</code></td>
+</tr>
+<tr>
+<td>Mesh_Nullify</td>
+<td><code>Objects/Bombs/nullify</code></td>
+</tr>
+<tr>
+<td>Mesh_Lazer</td>
+<td><code>Objects/Bombs/Laser</code></td>
+</tr>
+<tr>
+<td>Mesh_CubePlatform</td>
+<td><code>Objects/Shields/CubePlatform</code></td>
+</tr>
+<tr>
+<td>Mesh_HeartBomb</td>
+<td><code>Objects/Bombs/HeartBomb</code></td>
+</tr>
+<tr>
+<td>Mesh_NinjaStar</td>
+<td><code>Objects/Bombs/NinjaStar</code></td>
+</tr>
+<tr>
+<td>Mesh_Gum</td>
+<td><code>Objects/Bombs/Gum</code></td>
+</tr>
+<tr>
+<td>Mesh_Flamethrow</td>
+<td><code>Objects/Bombs/FireBall</code></td>
+</tr>
+<tr>
+<td>Mesh_Spear</td>
+<td><code>Objects/Bombs/Spear</code></td>
+</tr>
+<tr>
+<td>Mesh_Boomerang</td>
+<td><code>Objects/Bombs/Boomerang</code></td>
+</tr>
+<tr>
+<td>Mesh_Dart1</td>
+<td><code>Objects/Bombs/Dart1</code></td>
+</tr>
+<tr>
+<td>Mesh_Dart2</td>
+<td><code>Objects/Bombs/Dart2</code></td>
+</tr>
+<tr>
+<td>Mesh_Dart3</td>
+<td><code>Objects/Bombs/Dart3</code></td>
+</tr>
+<tr>
+<td>Mesh_Bullet</td>
+<td><code>Objects/Bombs/Bullet</code></td>
+</tr>
+<tr>
+<td>Mesh_Beam</td>
+<td><code>Objects/Bombs/Beam</code></td>
+</tr>
+<tr>
+<td>Mesh_Minion</td>
+<td><code>Objects/Bombs/Minion</code></td>
+</tr>
+<tr>
+<td>Mesh_DummyRing</td>
+<td><code>Objects/Rings/DummyRing</code></td>
+</tr>
+<tr>
+<td>Mesh_ExplosiveBomb</td>
+<td><code>Objects/Bombs/ExplosiveBomb</code></td>
+</tr>
+<tr>
+<td>Mesh_Blade</td>
+<td><code>Objects/Bombs/Blade</code></td>
+</tr>
+<tr>
+<td>Mesh_Stab</td>
+<td><code>Objects/Bombs/Stab</code></td>
+</tr>
+<tr>
+<td>Mesh_WaterBlob</td>
+<td><code>Objects/Bombs/WaterBlob</code></td>
+</tr>
+<tr>
+<td>Mesh_Note1</td>
+<td><code>Objects/Bombs/Note1</code></td>
+</tr>
+<tr>
+<td>Mesh_Note2</td>
+<td><code>Objects/Bombs/Note2</code></td>
+</tr>
+<tr>
+<td>Mesh_Note3</td>
+<td><code>Objects/Bombs/Note3</code></td>
+</tr>
+<tr>
+<td>Mesh_Wind</td>
+<td><code>Objects/Bombs/Wind</code></td>
+</tr>
+<tr>
+<td>Mesh_Knife</td>
+<td><code>Objects/Bombs/Knife</code></td>
+</tr>
+<tr>
+<td>Mesh_Hurricane</td>
+<td><code>Objects/Bombs/Hurricane</code></td>
+</tr>
+<tr>
+<td>Mesh_Tire</td>
+<td><code>Objects/Bombs/Tire</code></td>
+</tr>
+<tr>
+<td>Mesh_Leaf</td>
+<td><code>Objects/Bombs/Leaf</code></td>
+</tr>
+<tr>
+<td>Mesh_Gear</td>
+<td><code>Objects/Bombs/Gear</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_EggMissile4</td>
+<td><code>Objects/Enemies/Egg_Missile4</code></td>
+</tr>
+<tr>
+<td>Mesh_Kunai</td>
+<td><code>Objects/Bombs/Kunai</code></td>
+</tr>
+<tr>
+<td>Mesh_Cork</td>
+<td><code>Objects/Bombs/Cork</code></td>
+</tr>
+<tr>
+<td>Mesh_Hookshot</td>
+<td><code>Objects/Bombs/Hookshot</code></td>
+</tr>
+<tr>
+<td>Mesh_LockOn</td>
+<td><code>Objects/Bombs/Lock-on</code></td>
+</tr>
+<tr>
+<td>Mesh_Emerald</td>
+<td><code>Objects/Emeralds/Emerald</code></td>
+</tr>
+<tr>
+<td>Mesh_Sol</td>
+<td><code>Objects/Emeralds/Sol</code></td>
+</tr>
+<tr>
+<td>Mesh_Ruby</td>
+<td><code>Objects/Rings/RubyMenu</code></td>
+</tr>
+<tr>
+<td>Mesh_LifeCam</td>
+<td><code>Objects/Rings/Ring</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyPiece1</td>
+<td><code>Objects/Screws/EnemyPiece1</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyPiece2</td>
+<td><code>Objects/Screws/EnemyPiece2</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyPiece3</td>
+<td><code>Objects/Screws/EnemyPiece3</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyPiece4</td>
+<td><code>Objects/Screws/EnemyPiece4</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyPiece5</td>
+<td><code>Objects/Screws/EnemyPiece5</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyPiece6</td>
+<td><code>Objects/Screws/EnemyPiece6</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyPiece7</td>
+<td><code>Objects/Screws/EnemyPiece7</code></td>
+</tr>
+<tr>
+<td>Mesh_Point</td>
+<td><code>Objects/Point</code></td>
+</tr>
+<tr>
+<td>Mesh_Line</td>
+<td><code>Objects/Line</code></td>
+</tr>
+<tr>
+<td>Mesh_Bubble</td>
+<td><code>Objects/Bubble</code></td>
+</tr>
+<tr>
+<td>Mesh_Locker</td>
+<td><code>Objects/Locker</code></td>
+</tr>
+<tr>
+<td>Mesh_Locker2</td>
+<td><code>Objects/Locker2</code></td>
+</tr>
+<tr>
+<td>Mesh_RingThumb</td>
+<td><code>Objects/Rings/WarpThumb</code></td>
+</tr>
+<tr>
+<td>Mesh_WarpRing</td>
+<td><code>Objects/Rings/Ring</code></td>
+</tr>
+<tr>
+<td>Mesh_Timer5</td>
+<td><code>Objects/Rings/Ring</code></td>
+</tr>
+<tr>
+<td>Mesh_Timer10</td>
+<td><code>Objects/Rings/Ring</code></td>
+</tr>
+<tr>
+<td>Mesh_Timer20</td>
+<td><code>Objects/Rings/Ring</code></td>
+</tr>
+<tr>
+<td>Mesh_SpewRing</td>
+<td><code>Objects/Rings/Ring</code></td>
+</tr>
+<tr>
+<td>Mesh_Shard</td>
+<td><code>Objects/Rings/Shard</code></td>
+</tr>
+<tr>
+<td>Mesh_LightBeam</td>
+<td><code>Objects/Rings/ShardLight</code></td>
+</tr>
+<tr>
+<td>Mesh_SpewShard</td>
+<td><code>Objects/Rings/Shard</code></td>
+</tr>
+<tr>
+<td>Mesh_KunaiCoil</td>
+<td><code>Objects/Bombs/KunaiCoil</code></td>
+</tr>
+<tr>
+<td>Mesh_Goober</td>
+<td><code>Objects/Bombs/Goober</code></td>
+</tr>
+<tr>
+<td>Mesh_Death</td>
+<td><code>Objects/Loading</code></td>
+</tr>
+<tr>
+<td>Mesh_Summon</td>
+<td><code>Objects/Shields/Reinforce</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_BuzzMissile1</td>
+<td><code>Objects/Enemies/Buzz_Missile1</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_BuzzMissile2</td>
+<td><code>Objects/Enemies/Buzz_Missile2</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_ChaserMissile</td>
+<td><code>Objects/Enemies/EggChaser_Missile</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_EggMissile1</td>
+<td><code>Objects/Enemies/Egg_Missile1</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_EggMissile2</td>
+<td><code>Objects/Enemies/Egg_Missile2</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_EggMissile3</td>
+<td><code>Objects/Enemies/Egg_Missile3</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_FlapperBomb</td>
+<td><code>Objects/Enemies/EggFlapper_Bomb</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_PawnMissile</td>
+<td><code>Objects/Enemies/EggPawn_Missile</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_PawnCannon</td>
+<td><code>Objects/Enemies/EggCannon_Missile</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_HornetBomb</td>
+<td><code>Objects/Enemies/GunHornet_Bomb</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_KikiBomb</td>
+<td><code>Objects/Enemies/Kiki_Bomb</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_CrabMissile</td>
+<td><code>Objects/Enemies/Crab_Missile</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_SpinyMissile</td>
+<td><code>Objects/Enemies/Spiny_Missile</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_MissileBall</td>
+<td><code>Objects/Enemies/Missile_Ball</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_MissileGUN</td>
+<td><code>Objects/Enemies/Missile_GUN</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_CameronMissile</td>
+<td><code>Objects/Enemies/Cameron_Missile</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_LaserMissile</td>
+<td><code>Objects/Enemies/Laser_Missile</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_OrbinautBomb</td>
+<td><code>Objects/Enemies/Orbinaut_Bomb</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_SlicerSlicer</td>
+<td><code>Objects/Enemies/Slicer_Slicer</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_SpikesSpike</td>
+<td><code>Objects/Enemies/Spikes_Spike</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_AsteronPoint</td>
+<td><code>Objects/Enemies/Asteron_Point</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_MantaBomb</td>
+<td><code>Objects/Enemies/Manta_Bomb</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_MadmoleMushroom</td>
+<td><code>Objects/Enemies/Madmole_Mushroom</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_TakerSpikeBall</td>
+<td><code>Objects/Enemies/Taker_SpikeBall</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_AlienMissile</td>
+<td><code>Objects/Enemies/Alien_Missile</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_ExplosionMissile</td>
+<td><code>Objects/Enemies/Explosion_Missile</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_FCannonMissile</td>
+<td><code>Objects/Enemies/FCannonMissile</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_BomberMissile</td>
+<td><code>Objects/Enemies/BomberMissile</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_MadnessMissile</td>
+<td><code>Objects/Enemies/MetalMadnessMissile</code></td>
+</tr>
+<tr>
+<td>Mesh_EnemyMissile_MadnessNail</td>
+<td><code>Objects/Enemies/MetalMadnessNail</code></td>
+</tr>
+<tr>
+<td>Mesh_Drive1</td>
+<td><code>ChaoWorld/Drives/Drive1</code></td>
+</tr>
+<tr>
+<td>Mesh_Drive2</td>
+<td><code>ChaoWorld/Drives/Drive2</code></td>
+</tr>
+<tr>
+<td>Mesh_Drive3</td>
+<td><code>ChaoWorld/Drives/Drive3</code></td>
+</tr>
+<tr>
+<td>Mesh_Drive4</td>
+<td><code>ChaoWorld/Drives/Drive4</code></td>
+</tr>
+<tr>
+<td>Mesh_Drive5</td>
+<td><code>ChaoWorld/Drives/Drive5</code></td>
+</tr>
+<tr>
+<td>Mesh_Drive6</td>
+<td><code>ChaoWorld/Drives/Drive6</code></td>
+</tr>
+<tr>
+<td>Mesh_Drive7</td>
+<td><code>ChaoWorld/Drives/Drive7</code></td>
+</tr>
+<tr>
+<td>Mesh_Drive8</td>
+<td><code>ChaoWorld/Drives/Drive8</code></td>
+</tr>
+<tr>
+<td>Mesh_Drive9</td>
+<td><code>ChaoWorld/Drives/Drive9</code></td>
+</tr>
+<tr>
+<td>MESHES_ALWAYSTOTAL</td>
+<td></td>
+</tr>
+<tr>
+<td>Mesh_Omochao</td>
+<td><code>Characters/Omo</code></td>
+</tr>
+<tr>
+<td>Mesh_AfterImage</td>
+<td><code>/model/afterimage</code></td>
+</tr>
+<tr>
+<td>Mesh_Balloon1</td>
+<td><code>Objects/Balloons/Balloon1</code></td>
+</tr>
+<tr>
+<td>Mesh_Collectible</td>
+<td><code>Objects/Rings/Collectible</code></td>
+</tr>
+<tr>
+<td>Mesh_ChaoKey</td>
+<td><code>Objects/Rings/Shard</code></td>
+</tr>
+<tr>
+<td>Mesh_Balloon2</td>
+<td><code>Objects/Balloons/Balloon2</code></td>
+</tr>
+<tr>
+<td>Mesh_Balloon3</td>
+<td><code>Objects/Balloons/Balloon3</code></td>
+</tr>
+<tr>
+<td>Mesh_Balloon4</td>
+<td><code>Objects/Balloons/Balloon4</code></td>
+</tr>
+<tr>
+<td>Mesh_JumpPanel</td>
+<td><code>Objects/JumpPanel/JumpPanel</code></td>
+</tr>
+<tr>
+<td>Mesh_JumpPanel2</td>
+<td><code>Objects/JumpPanel/JumpPanel2</code></td>
+</tr>
+<tr>
+<td>Mesh_BoxCage</td>
+<td><code>Objects/Boxes/BoxCage</code></td>
+</tr>
+<tr>
+<td>Mesh_BoxIron</td>
+<td><code>Objects/Boxes/BoxIron</code></td>
+</tr>
+<tr>
+<td>Mesh_BoxMetal</td>
+<td><code>Objects/Boxes/BoxMetal</code></td>
+</tr>
+<tr>
+<td>Mesh_BoxWooden</td>
+<td><code>Objects/Boxes/BoxWooden</code></td>
+</tr>
+<tr>
+<td>Mesh_BoxLightOn</td>
+<td><code>Objects/Boxes/BoxLightOn</code></td>
+</tr>
+<tr>
+<td>Mesh_BoxLightOff</td>
+<td><code>Objects/Boxes/BoxLightOff</code></td>
+</tr>
+<tr>
+<td>Mesh_BoxTnt</td>
+<td><code>Objects/Boxes/BoxTnt</code></td>
+</tr>
+<tr>
+<td>Mesh_Chest</td>
+<td><code>Objects/Boxes/Chest</code></td>
+</tr>
+<tr>
+<td>Mesh_MoonRing</td>
+<td><code>Objects/Rings/Ring</code></td>
+</tr>
+<tr>
+<td>Mesh_Ring</td>
+<td><code>Objects/Rings/Ring</code></td>
+</tr>
+<tr>
+<td>Mesh_RingWire</td>
+<td><code>Objects/Rings/RingWire</code></td>
+</tr>
+<tr>
+<td>Mesh_RedRing</td>
+<td><code>Objects/Rings/RedRing</code></td>
+</tr>
+<tr>
+<td>Mesh_RedRingStar</td>
+<td><code>Objects/Rings/RedRingStar</code></td>
+</tr>
+<tr>
+<td>Mesh_BoxNitro</td>
+<td><code>Objects/Boxes/BoxNitro</code></td>
+</tr>
+<tr>
+<td>Mesh_BoxYellow</td>
+<td><code>Objects/Boxes/BoxYellow</code></td>
+</tr>
+<tr>
+<td>Mesh_CharacterRing</td>
+<td><code>Objects/Rings/CharacterRing</code></td>
+</tr>
+<tr>
+<td>Mesh_MissionCard</td>
+<td><code>Objects/Rings/MissionCard</code></td>
+</tr>
+<tr>
+<td>Mesh_BallBumperOn</td>
+<td><code>Objects/Bumpers/BallOn</code></td>
+</tr>
+<tr>
+<td>Mesh_BallBumperOff</td>
+<td><code>Objects/Bumpers/BallOff</code></td>
+</tr>
+<tr>
+<td>Mesh_GroundBumperOn</td>
+<td><code>Objects/Bumpers/BumperOn</code></td>
+</tr>
+<tr>
+<td>Mesh_GroundBumperOff</td>
+<td><code>Objects/Bumpers/BumperOff</code></td>
+</tr>
+<tr>
+<td>Mesh_MetroBumper1</td>
+<td><code>Objects/Bumpers/Metro1</code></td>
+</tr>
+<tr>
+<td>Mesh_MetroBumper2</td>
+<td><code>Objects/Bumpers/Metro2</code></td>
+</tr>
+<tr>
+<td>Mesh_PlateBumper1</td>
+<td><code>Objects/Bumpers/Plate1</code></td>
+</tr>
+<tr>
+<td>Mesh_PlateBumper2</td>
+<td><code>Objects/Bumpers/Plate2</code></td>
+</tr>
+<tr>
+<td>Mesh_PlateBumper3</td>
+<td><code>Objects/Bumpers/Plate3</code></td>
+</tr>
+<tr>
+<td>Mesh_PlateBumperX</td>
+<td><code>Objects/Bumpers/PlateX</code></td>
+</tr>
+<tr>
+<td>Mesh_TriangleBumper</td>
+<td><code>Objects/Bumpers/Triangle</code></td>
+</tr>
+<tr>
+<td>Mesh_Paddle</td>
+<td><code>Objects/Bumpers/Paddle</code></td>
+</tr>
+<tr>
+<td>Mesh_Token</td>
+<td><code>Objects/Rings/Token</code></td>
+</tr>
+<tr>
+<td>Mesh_Disc</td>
+<td><code>Objects/Rings/Disc</code></td>
+</tr>
+<tr>
+<td>Mesh_Paddle2</td>
+<td><code>Objects/Bumpers/Paddle2</code></td>
+</tr>
+<tr>
+<td>Mesh_Checkpoint</td>
+<td><code>Objects/Checkpoint/Checkpoint</code></td>
+</tr>
+<tr>
+<td>Mesh_CheckpointB</td>
+<td><code>Objects/Checkpoint/CheckpointB</code></td>
+</tr>
+<tr>
+<td>Mesh_CheckpointX</td>
+<td><code>Objects/Checkpoint/CheckpointX</code></td>
+</tr>
+<tr>
+<td>Mesh_Checkpoint2</td>
+<td><code>Objects/Checkpoint/Checkpoint2</code></td>
+</tr>
+<tr>
+<td>Mesh_Checkpoint2B</td>
+<td><code>Objects/Checkpoint/Checkpoint2B</code></td>
+</tr>
+<tr>
+<td>Mesh_Checkpoint2X</td>
+<td><code>Objects/Checkpoint/Checkpoint2X</code></td>
+</tr>
+<tr>
+<td>Mesh_Checkpoint3</td>
+<td><code>Objects/Checkpoint/Checkpoint3</code></td>
+</tr>
+<tr>
+<td>Mesh_Checkpoint3X</td>
+<td><code>Objects/Checkpoint/Checkpoint3X</code></td>
+</tr>
+<tr>
+<td>Mesh_Checkpoint3B</td>
+<td><code>Objects/Checkpoint/Checkpoint3B</code></td>
+</tr>
+<tr>
+<td>Mesh_DashPanel</td>
+<td><code>Objects/Fasteners/DashPanel</code></td>
+</tr>
+<tr>
+<td>Mesh_DashPanelPads</td>
+<td><code>Objects/Fasteners/DashPanelPads</code></td>
+</tr>
+<tr>
+<td>Mesh_GrindBooster</td>
+<td><code>Objects/Fasteners/GrindBooster</code></td>
+</tr>
+<tr>
+<td>Mesh_GrindBoosterPads</td>
+<td><code>Objects/Fasteners/GrindBoosterPads</code></td>
+</tr>
+<tr>
+<td>Mesh_DashRamp</td>
+<td><code>Objects/Fasteners/DashRamp</code></td>
+</tr>
+<tr>
+<td>Mesh_DashRampPads</td>
+<td><code>Objects/Fasteners/DashRampPads</code></td>
+</tr>
+<tr>
+<td>Mesh_TrickRamp</td>
+<td><code>Objects/Fasteners/TrickRamp</code></td>
+</tr>
+<tr>
+<td>Mesh_TrickRampPads</td>
+<td><code>Objects/Fasteners/TrickRampPads</code></td>
+</tr>
+<tr>
+<td>Mesh_Fan</td>
+<td><code>Objects/Fasteners/Fan</code></td>
+</tr>
+<tr>
+<td>Mesh_Gong</td>
+<td><code>Objects/Springs/Gong</code></td>
+</tr>
+<tr>
+<td>Mesh_DashHoop</td>
+<td><code>Objects/Hoops/Hoop</code></td>
+</tr>
+<tr>
+<td>Mesh_RainbowHoop</td>
+<td><code>Objects/Hoops/Hoop</code></td>
+</tr>
+<tr>
+<td>Mesh_Cloud</td>
+<td><code>Objects/Hoops/Cloud</code></td>
+</tr>
+<tr>
+<td>Mesh_Pole</td>
+<td><code>Objects/Springs/Pole</code></td>
+</tr>
+<tr>
+<td>Mesh_Accelerator</td>
+<td><code>Objects/Fasteners/Accelerator</code></td>
+</tr>
+<tr>
+<td>Mesh_AcceleratorLight</td>
+<td><code>Objects/Fasteners/AcceleratorLight</code></td>
+</tr>
+<tr>
+<td>Mesh_Invincible</td>
+<td><code>Objects/Monitors/Invincible</code></td>
+</tr>
+<tr>
+<td>Mesh_Monitor</td>
+<td><code>Objects/Monitors/Monitor</code></td>
+</tr>
+<tr>
+<td>Mesh_MonitorBalloon</td>
+<td><code>Objects/Monitors/MonitorBalloon</code></td>
+</tr>
+<tr>
+<td>Mesh_Bomb</td>
+<td><code>Objects/Monitors/Bomb</code></td>
+</tr>
+<tr>
+<td>Mesh_BoardX</td>
+<td><code>Objects/Monitors/BoardX</code></td>
+</tr>
+<tr>
+<td>Mesh_GliderX</td>
+<td><code>Objects/Monitors/GliderX</code></td>
+</tr>
+<tr>
+<td>Mesh_Wings</td>
+<td><code>Objects/Monitors/Wings</code></td>
+</tr>
+<tr>
+<td>Mesh_Shoe</td>
+<td><code>Objects/Monitors/Shoe</code></td>
+</tr>
+<tr>
+<td>Mesh_Trap</td>
+<td><code>Objects/Monitors/Trap</code></td>
+</tr>
+<tr>
+<td>Mesh_Multi</td>
+<td><code>Objects/Monitors/Multi</code></td>
+</tr>
+<tr>
+<td>Mesh_BRing5</td>
+<td><code>Objects/Rings/BRing5</code></td>
+</tr>
+<tr>
+<td>Mesh_BRing10</td>
+<td><code>Objects/Rings/BRing10</code></td>
+</tr>
+<tr>
+<td>Mesh_BRing20</td>
+<td><code>Objects/Rings/BRing20</code></td>
+</tr>
+<tr>
+<td>Mesh_Diamond</td>
+<td><code>Objects/Rings/Diamond</code></td>
+</tr>
+<tr>
+<td>Mesh_BRing5S</td>
+<td><code>Objects/Rings/BRing5S</code></td>
+</tr>
+<tr>
+<td>Mesh_BRing10S</td>
+<td><code>Objects/Rings/BRing10S</code></td>
+</tr>
+<tr>
+<td>Mesh_BRing20S</td>
+<td><code>Objects/Rings/BRing20S</code></td>
+</tr>
+<tr>
+<td>Mesh_Visual1</td>
+<td></td>
+</tr>
+<tr>
+<td>Mesh_BoxFloat</td>
+<td><code>Objects/Boxes/BoxFloat</code></td>
+</tr>
+<tr>
+<td>Mesh_Life</td>
+<td><code>Objects/Rings/Life</code></td>
+</tr>
+<tr>
+<td>Mesh_GoalRing</td>
+<td><code>Objects/Rings/GoalRing</code></td>
+</tr>
+<tr>
+<td>Mesh_GoalRuby</td>
+<td><code>Objects/Rings/GoalRuby</code></td>
+</tr>
+<tr>
+<td>Mesh_EmeraldGoal</td>
+<td><code>Objects/Emeralds/EmeraldGoal</code></td>
+</tr>
+<tr>
+<td>Mesh_SpikeBall</td>
+<td><code>Objects/Spikes/SpikeBall</code></td>
+</tr>
+<tr>
+<td>Mesh_SpikeBallCube</td>
+<td><code>Objects/Spikes/SpikeBallCube</code></td>
+</tr>
+<tr>
+<td>Mesh_SpikeBomb</td>
+<td><code>Objects/Spikes/SpikeBomb</code></td>
+</tr>
+<tr>
+<td>Mesh_SpikeBar1</td>
+<td><code>Objects/Spikes/SpikeBar1</code></td>
+</tr>
+<tr>
+<td>Mesh_SpikeBar2</td>
+<td><code>Objects/Spikes/SpikeBar2</code></td>
+</tr>
+<tr>
+<td>Mesh_SpikeBar3</td>
+<td><code>Objects/Spikes/SpikeBar3</code></td>
+</tr>
+<tr>
+<td>Mesh_SpikeBarPoles1</td>
+<td><code>Objects/Spikes/SpikeBarPoles1</code></td>
+</tr>
+<tr>
+<td>Mesh_SpikeBarPoles2</td>
+<td><code>Objects/Spikes/SpikeBarPoles2</code></td>
+</tr>
+<tr>
+<td>Mesh_SpikeBarPoles3</td>
+<td><code>Objects/Spikes/SpikeBarPoles3</code></td>
+</tr>
+<tr>
+<td>Mesh_SpikeCrusher</td>
+<td><code>Objects/Spikes/SpikeCrusher</code></td>
+</tr>
+<tr>
+<td>Mesh_SpikeDrill</td>
+<td><code>Objects/Spikes/SpikeDrill</code></td>
+</tr>
+<tr>
+<td>Mesh_SpikeDrillCube</td>
+<td><code>Objects/Spikes/SpikeDrillCube</code></td>
+</tr>
+<tr>
+<td>Mesh_SpikeDrillCube2</td>
+<td><code>Objects/Spikes/SpikeDrillCube2</code></td>
+</tr>
+<tr>
+<td>Mesh_SpikeSwing</td>
+<td><code>Objects/Spikes/SpikeSwing</code></td>
+</tr>
+<tr>
+<td>Mesh_SpikeSwingChain</td>
+<td><code>Objects/Spikes/SpikeSwingChain</code></td>
+</tr>
+<tr>
+<td>Mesh_SpikeSwingBall</td>
+<td><code>Objects/Spikes/SpikeSwingBall</code></td>
+</tr>
+<tr>
+<td>Mesh_SpikeCylinder</td>
+<td><code>Objects/Spikes/SpikeCylinder</code></td>
+</tr>
+<tr>
+<td>Mesh_SpikeCylinderCube</td>
+<td><code>Objects/Spikes/SpikeCylinderCube</code></td>
+</tr>
+<tr>
+<td>Mesh_Spring</td>
+<td><code>Objects/Springs/Spring</code></td>
+</tr>
+<tr>
+<td>Mesh_BSpring</td>
+<td><code>Objects/Springs/BSpring</code></td>
+</tr>
+<tr>
+<td>Mesh_SpringX</td>
+<td><code>Objects/Springs/SpringX</code></td>
+</tr>
+<tr>
+<td>Mesh_SpringTrap</td>
+<td><code>Objects/Springs/SpringTrap</code></td>
+</tr>
+<tr>
+<td>Mesh_SpringTrapX</td>
+<td><code>Objects/Springs/SpringTrapX</code></td>
+</tr>
+<tr>
+<td>Mesh_SpringThorn</td>
+<td><code>Objects/Springs/SpringThorn</code></td>
+</tr>
+<tr>
+<td>Mesh_SpringIce</td>
+<td><code>Objects/Springs/SpringIce</code></td>
+</tr>
+<tr>
+<td>Mesh_SwitchBase</td>
+<td><code>Objects/Springs/SwitchBase</code></td>
+</tr>
+<tr>
+<td>Mesh_SwitchOn</td>
+<td><code>Objects/Springs/SwitchOn</code></td>
+</tr>
+<tr>
+<td>Mesh_SwitchOff</td>
+<td><code>Objects/Springs/SwitchOff</code></td>
+</tr>
+<tr>
+<td>Mesh_SwitchClosedBase</td>
+<td><code>Objects/Springs/SwitchClosedBase</code></td>
+</tr>
+<tr>
+<td>Mesh_SwitchClosedTop</td>
+<td><code>Objects/Springs/SwitchClosedTop</code></td>
+</tr>
+<tr>
+<td>Mesh_SwitchAir</td>
+<td><code>Objects/Springs/SwitchAir</code></td>
+</tr>
+<tr>
+<td>Mesh_Teleporter</td>
+<td><code>Objects/Springs/Teleporter</code></td>
+</tr>
+<tr>
+<td>Mesh_Teleporter2</td>
+<td><code>Objects/Springs/Teleporter2</code></td>
+</tr>
+<tr>
+<td>Mesh_Teleporter3</td>
+<td><code>Objects/Springs/Teleporter3</code></td>
+</tr>
+<tr>
+<td>Mesh_Teleporter4</td>
+<td><code>Objects/Springs/Teleporter4</code></td>
+</tr>
+<tr>
+<td>Mesh_TeleporterEnd</td>
+<td><code>Objects/Springs/TeleporterEnd</code></td>
+</tr>
+<tr>
+<td>Mesh_Transporter</td>
+<td><code>ChaoWorld/BlackMarket/Transporter</code></td>
+</tr>
+<tr>
+<td>Mesh_Platform</td>
+<td><code>Objects/Springs/Platform</code></td>
+</tr>
+<tr>
+<td>Mesh_Spout</td>
+<td><code>Objects/Traps/Spout</code></td>
+</tr>
+<tr>
+<td>Mesh_ShockBar</td>
+<td><code>Objects/Traps/ShockBar</code></td>
+</tr>
+<tr>
+<td>Mesh_LaserV</td>
+<td><code>Objects/Traps/LaserV</code></td>
+</tr>
+<tr>
+<td>Mesh_LaserVX</td>
+<td><code>Objects/Traps/LaserVX</code></td>
+</tr>
+<tr>
+<td>Mesh_LaserH</td>
+<td><code>Objects/Traps/LaserH</code></td>
+</tr>
+<tr>
+<td>Mesh_LaserHX</td>
+<td><code>Objects/Traps/LaserHX</code></td>
+</tr>
+<tr>
+<td>Mesh_Laser2V</td>
+<td><code>Objects/Traps/Laser2V</code></td>
+</tr>
+<tr>
+<td>Mesh_Laser2VX</td>
+<td><code>Objects/Traps/Laser2VX</code></td>
+</tr>
+<tr>
+<td>Mesh_Laser2H</td>
+<td><code>Objects/Traps/Laser2H</code></td>
+</tr>
+<tr>
+<td>Mesh_Laser2HX</td>
+<td><code>Objects/Traps/Laser2HX</code></td>
+</tr>
+<tr>
+<td>Mesh_Cannon</td>
+<td><code>Objects/Springs/Cannon</code></td>
+</tr>
+<tr>
+<td>Mesh_ShieldNormalX</td>
+<td><code>Objects/Shields/ShieldNormalX</code></td>
+</tr>
+<tr>
+<td>Mesh_ShieldFlameX</td>
+<td><code>Objects/Shields/ShieldFlameX</code></td>
+</tr>
+<tr>
+<td>Mesh_ShieldBubbleX</td>
+<td><code>Objects/Shields/ShieldBubbleX</code></td>
+</tr>
+<tr>
+<td>Mesh_ShieldThunderX</td>
+<td><code>Objects/Shields/ShieldThunderX</code></td>
+</tr>
+<tr>
+<td>Mesh_ShieldEarthX</td>
+<td><code>Objects/Shields/ShieldEarthX</code></td>
+</tr>
+<tr>
+<td>Mesh_Tropical</td>
+<td><code>ChaoWorld/Trees/Tropical</code></td>
+</tr>
+<tr>
+<td>Mesh_TropicalTrunk</td>
+<td><code>ChaoWorld/Trees/TropicalTrunk</code></td>
+</tr>
+<tr>
+<td>Mesh_Tropical2</td>
+<td><code>ChaoWorld/Trees/Tropical2</code></td>
+</tr>
+<tr>
+<td>Mesh_Tropical2Trunk</td>
+<td><code>ChaoWorld/Trees/Tropical2Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_Tropical3</td>
+<td><code>ChaoWorld/Trees/Tropical3</code></td>
+</tr>
+<tr>
+<td>Mesh_TrashCan</td>
+<td><code>ChaoWorld/BlackMarket/TrashCan</code></td>
+</tr>
+<tr>
+<td>Mesh_Sack</td>
+<td><code>ChaoWorld/BlackMarket/Sack</code></td>
+</tr>
+<tr>
+<td>Mesh_Propeller</td>
+<td><code>Objects/Fasteners/Propeller</code></td>
+</tr>
+<tr>
+<td>Mesh_Handle</td>
+<td><code>Objects/Fasteners/Handle</code></td>
+</tr>
+<tr>
+<td>Mesh_Bar</td>
+<td><code>Objects/Fasteners/HorizontalBar</code></td>
+</tr>
+<tr>
+<td>Mesh_BarX</td>
+<td><code>Objects/Fasteners/HorizontalBarX</code></td>
+</tr>
+<tr>
+<td>Mesh_Escaper</td>
+<td><code>Objects/Springs/Escaper</code></td>
+</tr>
+<tr>
+<td>Mesh_Pulley</td>
+<td><code>Objects/Springs/Pulley</code></td>
+</tr>
+<tr>
+<td>Mesh_PulleyBase</td>
+<td><code>Objects/Springs/PulleyBase</code></td>
+</tr>
+<tr>
+<td>Mesh_Rocket</td>
+<td><code>Objects/Springs/Rocket</code></td>
+</tr>
+<tr>
+<td>Mesh_RocketBase</td>
+<td><code>Objects/Springs/RocketBase</code></td>
+</tr>
+<tr>
+<td>Mesh_Elevator</td>
+<td><code>Objects/Springs/Elevator</code></td>
+</tr>
+<tr>
+<td>Mesh_Explosion</td>
+<td><code>Objects/Traps/Explosion</code></td>
+</tr>
+<tr>
+<td>Mesh_Rock_brown</td>
+<td><code>Objects/Breakables/Rock_brown</code></td>
+</tr>
+<tr>
+<td>Mesh_Rock_grey</td>
+<td><code>Objects/Breakables/Rock_grey</code></td>
+</tr>
+<tr>
+<td>Mesh_Crystal_metal</td>
+<td><code>Objects/Breakables/MadCrystal</code></td>
+</tr>
+<tr>
+<td>Mesh_Crystal_red</td>
+<td><code>Objects/Breakables/Crystal_red</code></td>
+</tr>
+<tr>
+<td>Mesh_Crystal_green</td>
+<td><code>Objects/Breakables/Crystal_green</code></td>
+</tr>
+<tr>
+<td>Mesh_Crystal_blue</td>
+<td><code>Objects/Breakables/Crystal_blue</code></td>
+</tr>
+<tr>
+<td>Mesh_Icicle1</td>
+<td><code>Objects/Shields/Icicle1</code></td>
+</tr>
+<tr>
+<td>Mesh_Icicle2</td>
+<td><code>Objects/Shields/Icicle2</code></td>
+</tr>
+<tr>
+<td>Mesh_IcicleBig1</td>
+<td><code>Objects/Shields/IcicleBig1</code></td>
+</tr>
+<tr>
+<td>Mesh_IcicleBig2</td>
+<td><code>Objects/Shields/IcicleBig2</code></td>
+</tr>
+<tr>
+<td>Mesh_IcicleShard1</td>
+<td><code>Objects/Shields/IcicleShard1</code></td>
+</tr>
+<tr>
+<td>Mesh_IcicleShard2</td>
+<td><code>Objects/Shields/IcicleShard2</code></td>
+</tr>
+<tr>
+<td>Mesh_IcicleShard3</td>
+<td><code>Objects/Shields/IcicleShard3</code></td>
+</tr>
+<tr>
+<td>Mesh_IceDecor1</td>
+<td><code>Objects/Shields/IceDecor1</code></td>
+</tr>
+<tr>
+<td>Mesh_IceDecor2</td>
+<td><code>Objects/Shields/IceDecor2</code></td>
+</tr>
+<tr>
+<td>Mesh_IceDecorShard1</td>
+<td><code>Objects/Shields/IceDecorShard1</code></td>
+</tr>
+<tr>
+<td>Mesh_IceDecorShard2</td>
+<td><code>Objects/Shields/IceDecorShard2</code></td>
+</tr>
+<tr>
+<td>Mesh_IceDecorShard3</td>
+<td><code>Objects/Shields/IceDecorShard3</code></td>
+</tr>
+<tr>
+<td>Mesh_IceDecorShard4</td>
+<td><code>Objects/Shields/IceDecorShard4</code></td>
+</tr>
+<tr>
+<td>Mesh_IceDecorShard5</td>
+<td><code>Objects/Shields/IceDecorShard5</code></td>
+</tr>
+<tr>
+<td>Mesh_Car_Sedan1</td>
+<td><code>Objects/Monitors/CarSedan1</code></td>
+</tr>
+<tr>
+<td>Mesh_Car_Sedan2</td>
+<td><code>Objects/Monitors/CarSedan2</code></td>
+</tr>
+<tr>
+<td>Mesh_Car_Sedan3</td>
+<td><code>Objects/Monitors/CarSedan3</code></td>
+</tr>
+<tr>
+<td>Mesh_Car_Compact1</td>
+<td><code>Objects/Monitors/CarCompact1</code></td>
+</tr>
+<tr>
+<td>Mesh_Car_Compact2</td>
+<td><code>Objects/Monitors/CarCompact2</code></td>
+</tr>
+<tr>
+<td>Mesh_Car_Compact3</td>
+<td><code>Objects/Monitors/CarCompact3</code></td>
+</tr>
+<tr>
+<td>Mesh_Car_Wagon1</td>
+<td><code>Objects/Monitors/CarWagon1</code></td>
+</tr>
+<tr>
+<td>Mesh_Car_Wagon2</td>
+<td><code>Objects/Monitors/CarWagon2</code></td>
+</tr>
+<tr>
+<td>Mesh_Car_Wagon3</td>
+<td><code>Objects/Monitors/CarWagon3</code></td>
+</tr>
+<tr>
+<td>Mesh_Car_Taxi</td>
+<td><code>Objects/Monitors/CarTaxi</code></td>
+</tr>
+<tr>
+<td>Mesh_Hint</td>
+<td><code>Objects/Rings/Hint</code></td>
+</tr>
+<tr>
+<td>Mesh_Counter1</td>
+<td><code>Objects/Rings/Counter1</code></td>
+</tr>
+<tr>
+<td>Mesh_Counter2</td>
+<td><code>Objects/Rings/Counter2</code></td>
+</tr>
+<tr>
+<td>Mesh_Counter3</td>
+<td><code>Objects/Rings/Counter3</code></td>
+</tr>
+<tr>
+<td>Mesh_Counter4</td>
+<td><code>Objects/Rings/Counter4</code></td>
+</tr>
+<tr>
+<td>Mesh_Counter5</td>
+<td><code>Objects/Rings/Counter5</code></td>
+</tr>
+<tr>
+<td>Mesh_Sign_speed</td>
+<td><code>Objects/Rings/Sign_speed</code></td>
+</tr>
+<tr>
+<td>Mesh_Sign_fly</td>
+<td><code>Objects/Rings/Sign_fly</code></td>
+</tr>
+<tr>
+<td>Mesh_Sign_power</td>
+<td><code>Objects/Rings/Sign_power</code></td>
+</tr>
+<tr>
+<td>Mesh_Sign_fall</td>
+<td><code>Objects/Rings/Sign_fall</code></td>
+</tr>
+<tr>
+<td>Mesh_Sign_up</td>
+<td><code>Objects/Rings/Sign_up</code></td>
+</tr>
+<tr>
+<td>Mesh_Sign_down</td>
+<td><code>Objects/Rings/Sign_down</code></td>
+</tr>
+<tr>
+<td>Mesh_Sign_left</td>
+<td><code>Objects/Rings/Sign_left</code></td>
+</tr>
+<tr>
+<td>Mesh_Sign_right</td>
+<td><code>Objects/Rings/Sign_right</code></td>
+</tr>
+<tr>
+<td>Mesh_Sign_homing</td>
+<td><code>Objects/Rings/Sign_homing</code></td>
+</tr>
+<tr>
+<td>Mesh_Sign_lightdash</td>
+<td><code>Objects/Rings/Sign_lightdash</code></td>
+</tr>
+<tr>
+<td>Mesh_Bell</td>
+<td><code>Objects/Rings/Bell</code></td>
+</tr>
+<tr>
+<td>Mesh_Butterfly1</td>
+<td><code>Objects/Visuals/Butterfly1</code></td>
+</tr>
+<tr>
+<td>Mesh_Butterfly2</td>
+<td><code>Objects/Visuals/Butterfly2</code></td>
+</tr>
+<tr>
+<td>Mesh_Butterfly3</td>
+<td><code>Objects/Visuals/Butterfly3</code></td>
+</tr>
+<tr>
+<td>Mesh_Seagull</td>
+<td><code>Objects/Visuals/Seagull</code></td>
+</tr>
+<tr>
+<td>Mesh_Fish</td>
+<td><code>Objects/Visuals/Fish</code></td>
+</tr>
+<tr>
+<td>Mesh_Manta</td>
+<td><code>Objects/Visuals/Manta</code></td>
+</tr>
+<tr>
+<td>Mesh_Turtle</td>
+<td><code>Objects/Visuals/Turtle</code></td>
+</tr>
+<tr>
+<td>Mesh_Orca</td>
+<td><code>Objects/Visuals/Orca</code></td>
+</tr>
+<tr>
+<td>Mesh_Dolphin</td>
+<td><code>Objects/Visuals/Dolphin</code></td>
+</tr>
+<tr>
+<td>Mesh_Chair</td>
+<td><code>Objects/Visuals/Chair</code></td>
+</tr>
+<tr>
+<td>Mesh_Parasol</td>
+<td><code>Objects/Visuals/Parasol</code></td>
+</tr>
+<tr>
+<td>Mesh_AirBalloon1</td>
+<td><code>Objects/Visuals/AirBalloon1</code></td>
+</tr>
+<tr>
+<td>Mesh_AirBalloon2</td>
+<td><code>Objects/Visuals/AirBalloon2</code></td>
+</tr>
+<tr>
+<td>Mesh_AirBalloon3</td>
+<td><code>Objects/Visuals/AirBalloon3</code></td>
+</tr>
+<tr>
+<td>Mesh_Helicopter</td>
+<td><code>Objects/Visuals/Helicopter</code></td>
+</tr>
+<tr>
+<td>Mesh_Rainbow</td>
+<td><code>Objects/Visuals/Rainbow</code></td>
+</tr>
+<tr>
+<td>Mesh_Flicky1</td>
+<td><code>Objects/Flickies/Flicky1</code></td>
+</tr>
+<tr>
+<td>Mesh_Flicky2</td>
+<td><code>Objects/Flickies/Flicky2</code></td>
+</tr>
+<tr>
+<td>Mesh_Flicky3</td>
+<td><code>Objects/Flickies/Flicky3</code></td>
+</tr>
+<tr>
+<td>Mesh_Flicky4</td>
+<td><code>Objects/Flickies/Flicky4</code></td>
+</tr>
+<tr>
+<td>Mesh_Capsule</td>
+<td><code>Objects/Springs/Capsule</code></td>
+</tr>
+<tr>
+<td>Mesh_WispBlack</td>
+<td><code>Objects/Wisps/WispBlack</code></td>
+</tr>
+<tr>
+<td>Mesh_WispBlue</td>
+<td><code>Objects/Wisps/WispBlue</code></td>
+</tr>
+<tr>
+<td>Mesh_WispCrimson</td>
+<td><code>Objects/Wisps/WispCrimson</code></td>
+</tr>
+<tr>
+<td>Mesh_WispCyan</td>
+<td><code>Objects/Wisps/WispCyan</code></td>
+</tr>
+<tr>
+<td>Mesh_WispForest</td>
+<td><code>Objects/Wisps/WispForest</code></td>
+</tr>
+<tr>
+<td>Mesh_WispGray</td>
+<td><code>Objects/Wisps/WispGray</code></td>
+</tr>
+<tr>
+<td>Mesh_WispGreen</td>
+<td><code>Objects/Wisps/WispGreen</code></td>
+</tr>
+<tr>
+<td>Mesh_WispIndigo</td>
+<td><code>Objects/Wisps/WispIndigo</code></td>
+</tr>
+<tr>
+<td>Mesh_WispIvory</td>
+<td><code>Objects/Wisps/WispIvory</code></td>
+</tr>
+<tr>
+<td>Mesh_WispMagenta</td>
+<td><code>Objects/Wisps/WispMagenta</code></td>
+</tr>
+<tr>
+<td>Mesh_WispOrange</td>
+<td><code>Objects/Wisps/WispOrange</code></td>
+</tr>
+<tr>
+<td>Mesh_WispPink</td>
+<td><code>Objects/Wisps/WispPink</code></td>
+</tr>
+<tr>
+<td>Mesh_WispPurple</td>
+<td><code>Objects/Wisps/WispPurple</code></td>
+</tr>
+<tr>
+<td>Mesh_WispRed</td>
+<td><code>Objects/Wisps/WispRed</code></td>
+</tr>
+<tr>
+<td>Mesh_WispViolet</td>
+<td><code>Objects/Wisps/WispViolet</code></td>
+</tr>
+<tr>
+<td>Mesh_WispWhite</td>
+<td><code>Objects/Wisps/WispWhite</code></td>
+</tr>
+<tr>
+<td>Mesh_WispYellow</td>
+<td><code>Objects/Wisps/WispYellow</code></td>
+</tr>
+<tr>
+<td>Mesh_Balloonpiece1</td>
+<td><code>Objects/Balloons/Balloonpiece1</code></td>
+</tr>
+<tr>
+<td>Mesh_Balloonpiece2</td>
+<td><code>Objects/Balloons/Balloonpiece2</code></td>
+</tr>
+<tr>
+<td>Mesh_Balloonpiece3</td>
+<td><code>Objects/Balloons/Balloonpiece3</code></td>
+</tr>
+<tr>
+<td>Mesh_Balloonpiece4</td>
+<td><code>Objects/Balloons/Balloonpiece4</code></td>
+</tr>
+<tr>
+<td>Mesh_Balloonpiece5</td>
+<td><code>Objects/Balloons/Balloonpiece5</code></td>
+</tr>
+<tr>
+<td>Mesh_BoxPiece1</td>
+<td><code>Objects/Boxes/BoxPiece1</code></td>
+</tr>
+<tr>
+<td>Mesh_BoxPiece2</td>
+<td><code>Objects/Boxes/BoxPiece2</code></td>
+</tr>
+<tr>
+<td>Mesh_BoxPiece3</td>
+<td><code>Objects/Boxes/BoxPiece3</code></td>
+</tr>
+<tr>
+<td>Mesh_BoxPiece4</td>
+<td><code>Objects/Boxes/BoxPiece4</code></td>
+</tr>
+<tr>
+<td>Mesh_SpikeBombPiece1</td>
+<td><code>Objects/Spikes/SpikeBombPiece1</code></td>
+</tr>
+<tr>
+<td>Mesh_SpikeBombPiece2</td>
+<td><code>Objects/Spikes/SpikeBombPiece2</code></td>
+</tr>
+<tr>
+<td>Mesh_SpikeCrusherPiece1</td>
+<td><code>Objects/Spikes/SpikeCrusherPiece1</code></td>
+</tr>
+<tr>
+<td>Mesh_SpikeCrusherPiece2</td>
+<td><code>Objects/Spikes/SpikeCrusherPiece2</code></td>
+</tr>
+<tr>
+<td>Mesh_RockChunk1_brown</td>
+<td><code>Objects/Breakables/RockChunk1_brown</code></td>
+</tr>
+<tr>
+<td>Mesh_RockChunk2_brown</td>
+<td><code>Objects/Breakables/RockChunk2_brown</code></td>
+</tr>
+<tr>
+<td>Mesh_RockChunk3_brown</td>
+<td><code>Objects/Breakables/RockChunk3_brown</code></td>
+</tr>
+<tr>
+<td>Mesh_RockChunk1_grey</td>
+<td><code>Objects/Breakables/RockChunk1_grey</code></td>
+</tr>
+<tr>
+<td>Mesh_RockChunk2_grey</td>
+<td><code>Objects/Breakables/RockChunk2_grey</code></td>
+</tr>
+<tr>
+<td>Mesh_RockChunk3_grey</td>
+<td><code>Objects/Breakables/RockChunk3_grey</code></td>
+</tr>
+<tr>
+<td>Mesh_CrystalChunk1_red</td>
+<td><code>Objects/Breakables/CrystalChunk1_red</code></td>
+</tr>
+<tr>
+<td>Mesh_CrystalChunk2_red</td>
+<td><code>Objects/Breakables/CrystalChunk2_red</code></td>
+</tr>
+<tr>
+<td>Mesh_CrystalChunk3_red</td>
+<td><code>Objects/Breakables/CrystalChunk3_red</code></td>
+</tr>
+<tr>
+<td>Mesh_CrystalChunk1_green</td>
+<td><code>Objects/Breakables/CrystalChunk1_green</code></td>
+</tr>
+<tr>
+<td>Mesh_CrystalChunk2_green</td>
+<td><code>Objects/Breakables/CrystalChunk2_green</code></td>
+</tr>
+<tr>
+<td>Mesh_CrystalChunk3_green</td>
+<td><code>Objects/Breakables/CrystalChunk3_green</code></td>
+</tr>
+<tr>
+<td>Mesh_CrystalChunk1_blue</td>
+<td><code>Objects/Breakables/CrystalChunk1_blue</code></td>
+</tr>
+<tr>
+<td>Mesh_CrystalChunk2_blue</td>
+<td><code>Objects/Breakables/CrystalChunk2_blue</code></td>
+</tr>
+<tr>
+<td>Mesh_CrystalChunk3_blue</td>
+<td><code>Objects/Breakables/CrystalChunk3_blue</code></td>
+</tr>
+<tr>
+<td>Mesh_CrystalChunk1_metal</td>
+<td><code>Objects/Breakables/MadCrystalChunk1</code></td>
+</tr>
+<tr>
+<td>Mesh_CrystalChunk2_metal</td>
+<td><code>Objects/Breakables/MadCrystalChunk2</code></td>
+</tr>
+<tr>
+<td>Mesh_CrystalChunk3_metal</td>
+<td><code>Objects/Breakables/MadCrystalChunk3</code></td>
+</tr>
+<tr>
+<td>MESHES_OBJECTSTOTAL</td>
+<td></td>
+</tr>
+<tr>
+<td>Mesh_Tree1</td>
+<td><code>Objects/Plants/Tree1</code></td>
+</tr>
+<tr>
+<td>Mesh_Tree2</td>
+<td><code>Objects/Plants/Tree2</code></td>
+</tr>
+<tr>
+<td>Mesh_Tree3</td>
+<td><code>Objects/Plants/Tree3</code></td>
+</tr>
+<tr>
+<td>Mesh_Tree4</td>
+<td><code>Objects/Plants/Tree4</code></td>
+</tr>
+<tr>
+<td>Mesh_Tree5</td>
+<td><code>Objects/Plants/Tree5</code></td>
+</tr>
+<tr>
+<td>Mesh_Tree6</td>
+<td><code>Objects/Plants/Tree6</code></td>
+</tr>
+<tr>
+<td>Mesh_Tree1Trunk</td>
+<td><code>Objects/Plants/Tree1Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_Tree2Trunk</td>
+<td><code>Objects/Plants/Tree2Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_Tree3Trunk</td>
+<td><code>Objects/Plants/Tree3Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_Tree4Trunk</td>
+<td><code>Objects/Plants/Tree4Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_Tree5Trunk</td>
+<td><code>Objects/Plants/Tree5Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_Tree6Trunk</td>
+<td><code>Objects/Plants/Tree6Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_Shrub1</td>
+<td><code>Objects/Plants/Shrub1</code></td>
+</tr>
+<tr>
+<td>Mesh_Shrub1Trunk</td>
+<td><code>Objects/Plants/Shrub1Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_Shrub2</td>
+<td><code>Objects/Plants/Shrub2</code></td>
+</tr>
+<tr>
+<td>Mesh_Shrub3</td>
+<td><code>Objects/Plants/Shrub3</code></td>
+</tr>
+<tr>
+<td>Mesh_Shrub4</td>
+<td><code>Objects/Plants/Shrub4</code></td>
+</tr>
+<tr>
+<td>Mesh_Shrub4Trunk</td>
+<td><code>Objects/Plants/Shrub4Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_Shrub5</td>
+<td><code>Objects/Plants/Shrub5</code></td>
+</tr>
+<tr>
+<td>Mesh_Shrub5Trunk</td>
+<td><code>Objects/Plants/Shrub5Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_Shrub6</td>
+<td><code>Objects/Plants/Shrub6</code></td>
+</tr>
+<tr>
+<td>Mesh_Bush1</td>
+<td><code>Objects/Plants/Bush1</code></td>
+</tr>
+<tr>
+<td>Mesh_Bush2</td>
+<td><code>Objects/Plants/Bush2</code></td>
+</tr>
+<tr>
+<td>Mesh_Bush3</td>
+<td><code>Objects/Plants/Bush3</code></td>
+</tr>
+<tr>
+<td>Mesh_Bush4</td>
+<td><code>Objects/Plants/Bush4</code></td>
+</tr>
+<tr>
+<td>Mesh_Bush5</td>
+<td><code>Objects/Plants/Bush5</code></td>
+</tr>
+<tr>
+<td>Mesh_Bush6</td>
+<td><code>Objects/Plants/Bush6</code></td>
+</tr>
+<tr>
+<td>Mesh_Grass1</td>
+<td><code>Objects/Plants/Grass1</code></td>
+</tr>
+<tr>
+<td>Mesh_Grass2</td>
+<td><code>Objects/Plants/Grass2</code></td>
+</tr>
+<tr>
+<td>Mesh_Grass3</td>
+<td><code>Objects/Plants/Grass3</code></td>
+</tr>
+<tr>
+<td>Mesh_Grass4</td>
+<td><code>Objects/Plants/Grass4</code></td>
+</tr>
+<tr>
+<td>Mesh_Grass5</td>
+<td><code>Objects/Plants/Grass5</code></td>
+</tr>
+<tr>
+<td>Mesh_Grass6</td>
+<td><code>Objects/Plants/Grass6</code></td>
+</tr>
+<tr>
+<td>Mesh_Grass7</td>
+<td><code>Objects/Plants/Grass7</code></td>
+</tr>
+<tr>
+<td>Mesh_Grass8</td>
+<td><code>Objects/Plants/Grass8</code></td>
+</tr>
+<tr>
+<td>Mesh_Grass9</td>
+<td><code>Objects/Plants/Grass9</code></td>
+</tr>
+<tr>
+<td>Mesh_Grass10</td>
+<td><code>Objects/Plants/Grass10</code></td>
+</tr>
+<tr>
+<td>Mesh_Tree1Sakura</td>
+<td><code>Objects/Plants/Tree1Sakura</code></td>
+</tr>
+<tr>
+<td>Mesh_Tree2Sakura</td>
+<td><code>Objects/Plants/Tree2Sakura</code></td>
+</tr>
+<tr>
+<td>Mesh_Tree3Sakura</td>
+<td><code>Objects/Plants/Tree3Sakura</code></td>
+</tr>
+<tr>
+<td>Mesh_Tree4Sakura</td>
+<td><code>Objects/Plants/Tree4Sakura</code></td>
+</tr>
+<tr>
+<td>Mesh_Tree5Sakura</td>
+<td><code>Objects/Plants/Tree5Sakura</code></td>
+</tr>
+<tr>
+<td>Mesh_Tree6Sakura</td>
+<td><code>Objects/Plants/Tree6Sakura</code></td>
+</tr>
+<tr>
+<td>Mesh_Palm1</td>
+<td><code>Objects/Plants/Palm1</code></td>
+</tr>
+<tr>
+<td>Mesh_Palm2</td>
+<td><code>Objects/Plants/Palm2</code></td>
+</tr>
+<tr>
+<td>Mesh_Palm3</td>
+<td><code>Objects/Plants/Palm3</code></td>
+</tr>
+<tr>
+<td>Mesh_Palm4</td>
+<td><code>Objects/Plants/Palm4</code></td>
+</tr>
+<tr>
+<td>Mesh_Palm1Trunk</td>
+<td><code>Objects/Plants/Palm1Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_Palm2Trunk</td>
+<td><code>Objects/Plants/Palm2Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_Palm3Trunk</td>
+<td><code>Objects/Plants/Palm3Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_Palm4Trunk</td>
+<td><code>Objects/Plants/Palm4Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_WildPalm1</td>
+<td><code>Objects/Plants/WildPalm1</code></td>
+</tr>
+<tr>
+<td>Mesh_WildPalm2</td>
+<td><code>Objects/Plants/WildPalm2</code></td>
+</tr>
+<tr>
+<td>Mesh_WildPalm3</td>
+<td><code>Objects/Plants/WildPalm3</code></td>
+</tr>
+<tr>
+<td>Mesh_WildPalm4</td>
+<td><code>Objects/Plants/WildPalm4</code></td>
+</tr>
+<tr>
+<td>Mesh_WildPalm5</td>
+<td><code>Objects/Plants/WildPalm5</code></td>
+</tr>
+<tr>
+<td>Mesh_WildPalm6</td>
+<td><code>Objects/Plants/WildPalm6</code></td>
+</tr>
+<tr>
+<td>Mesh_WildPalm1Trunk</td>
+<td><code>Objects/Plants/WildPalm1Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_WildPalm2Trunk</td>
+<td><code>Objects/Plants/WildPalm2Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_WildPalm3Trunk</td>
+<td><code>Objects/Plants/WildPalm3Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_WildPalm4Trunk</td>
+<td><code>Objects/Plants/WildPalm4Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_WildPalm5Trunk</td>
+<td><code>Objects/Plants/WildPalm5Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_WildPalm6Trunk</td>
+<td><code>Objects/Plants/WildPalm6Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_Flower1</td>
+<td><code>Objects/Plants/Flower1</code></td>
+</tr>
+<tr>
+<td>Mesh_Flower2</td>
+<td><code>Objects/Plants/Flower2</code></td>
+</tr>
+<tr>
+<td>Mesh_Flower3</td>
+<td><code>Objects/Plants/Flower3</code></td>
+</tr>
+<tr>
+<td>Mesh_Flower4</td>
+<td><code>Objects/Plants/Flower4</code></td>
+</tr>
+<tr>
+<td>Mesh_Flower5</td>
+<td><code>Objects/Plants/Flower5</code></td>
+</tr>
+<tr>
+<td>Mesh_Tree1Snowy</td>
+<td><code>Objects/Plants/Tree1Snowy</code></td>
+</tr>
+<tr>
+<td>Mesh_Tree2Snowy</td>
+<td><code>Objects/Plants/Tree2Snowy</code></td>
+</tr>
+<tr>
+<td>Mesh_Tree3Snowy</td>
+<td><code>Objects/Plants/Tree3Snowy</code></td>
+</tr>
+<tr>
+<td>Mesh_Tree4Snowy</td>
+<td><code>Objects/Plants/Tree4Snowy</code></td>
+</tr>
+<tr>
+<td>Mesh_Tree5Snowy</td>
+<td><code>Objects/Plants/Tree5Snowy</code></td>
+</tr>
+<tr>
+<td>Mesh_Tree6Snowy</td>
+<td><code>Objects/Plants/Tree6Snowy</code></td>
+</tr>
+<tr>
+<td>Mesh_Vine1</td>
+<td><code>Objects/Plants/Vine1</code></td>
+</tr>
+<tr>
+<td>Mesh_DryTree1Trunk</td>
+<td><code>Objects/Plants/DryTree1Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_DryTree2Trunk</td>
+<td><code>Objects/Plants/DryTree2Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_DryTree3Trunk</td>
+<td><code>Objects/Plants/DryTree3Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_Adabat1</td>
+<td><code>Objects/Plants/Adabat1</code></td>
+</tr>
+<tr>
+<td>Mesh_Adabat2</td>
+<td><code>Objects/Plants/Adabat2</code></td>
+</tr>
+<tr>
+<td>Mesh_Adabat3</td>
+<td><code>Objects/Plants/Adabat3</code></td>
+</tr>
+<tr>
+<td>Mesh_Adabat4</td>
+<td><code>Objects/Plants/Adabat4</code></td>
+</tr>
+<tr>
+<td>Mesh_Adabat5</td>
+<td><code>Objects/Plants/Adabat5</code></td>
+</tr>
+<tr>
+<td>Mesh_Adabat3Trunk</td>
+<td><code>Objects/Plants/Adabat3Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_Adabat4Trunk</td>
+<td><code>Objects/Plants/Adabat4Trunk</code></td>
+</tr>
+<tr>
+<td>Mesh_Adabat5Trunk</td>
+<td><code>Objects/Plants/Adabat5Trunk</code></td>
+</tr>
+<tr>
+<td>MESHES_PLANTSTOTAL</td>
+<td></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Man</td>
+<td><code>Objects/Enemies/Man</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Nightmare</td>
+<td><code>Objects/Enemies/Nightmare</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Nightmare2</td>
+<td><code>Objects/Enemies/Nightmare2</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_AeroCannon</td>
+<td><code>Objects/Enemies/AeroCannon</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_BuzzBomber</td>
+<td><code>Objects/Enemies/BuzzBomber</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Buzzer</td>
+<td><code>Objects/Enemies/Buzzer</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_CaterkillerBody</td>
+<td><code>Objects/Enemies/CaterkillerBody</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_CaterkillerBase</td>
+<td><code>Objects/Enemies/CaterkillerBase</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Caterkiller</td>
+<td><code>Objects/Enemies/Caterkiller</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Sweeper</td>
+<td><code>Objects/Enemies/Sweeper</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Chopper</td>
+<td><code>Objects/Enemies/Chopper</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Crabmeat</td>
+<td><code>Objects/Enemies/Crabmeat</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Chaser</td>
+<td><code>Objects/Enemies/EggChaser</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Fighter</td>
+<td><code>Objects/Enemies/EggFighter</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Flapper</td>
+<td><code>Objects/Enemies/EggFlapper</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_FlapperGun</td>
+<td><code>Objects/Enemies/EggFlapperGun</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_FlapperBomb</td>
+<td><code>Objects/Enemies/EggFlapperBomb</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_FlapperNeedle</td>
+<td><code>Objects/Enemies/EggFlapperNeedle</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_PawnGun</td>
+<td><code>Objects/Enemies/EggPawnGun</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_PawnCannon</td>
+<td><code>Objects/Enemies/EggFlapper_Gun</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_PawnSword</td>
+<td><code>Objects/Enemies/EggPawnSword</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_PawnShield</td>
+<td><code>Objects/Enemies/EggPawnShield</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Pawn</td>
+<td><code>Objects/Enemies/EggPawn</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Grabber</td>
+<td><code>Objects/Enemies/Grabber</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Beetle</td>
+<td><code>Objects/Enemies/GunBeetle</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_BeetleMono</td>
+<td><code>Objects/Enemies/GunBeetleMono</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_BeetleSpark</td>
+<td><code>Objects/Enemies/GunBeetleSpark</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_BeetleSpring</td>
+<td><code>Objects/Enemies/GunBeetleSpring</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_BeetleGun</td>
+<td><code>Objects/Enemies/GunBeetleGun</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_ArtificialChaos</td>
+<td><code>Objects/Enemies/ArtificialChaos</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_ArtificialChaos2</td>
+<td><code>Objects/Enemies/ArtificialChaos2</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Inactive</td>
+<td><code>Objects/Enemies/Inactive</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_EggGunner</td>
+<td><code>Objects/Enemies/EggGunner</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Hornet</td>
+<td><code>Objects/Enemies/GunHornet</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_HunterShield</td>
+<td><code>Objects/Enemies/GunHunterShield</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Hunter</td>
+<td><code>Objects/Enemies/GunHunter</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Rhino</td>
+<td><code>Objects/Enemies/GunRhino</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_RhinoSpikes</td>
+<td><code>Objects/Enemies/GunRhinoSpikes</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Jaws</td>
+<td><code>Objects/Enemies/Jaws</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Kiki</td>
+<td><code>Objects/Enemies/Kiki</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_CopSpeeder</td>
+<td><code>Objects/Enemies/CopSpeeder</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_CopRacer1</td>
+<td><code>Objects/Enemies/CopRacer1</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_CopRacer2</td>
+<td><code>Objects/Enemies/CopRacer2</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_CopRacer3</td>
+<td><code>Objects/Enemies/CopRacer3</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_CopRacer4</td>
+<td><code>Objects/Enemies/CopRacer4</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_CopRacer5</td>
+<td><code>Objects/Enemies/CopRacer5</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_CopRacer6</td>
+<td><code>Objects/Enemies/CopRacer6</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_CopRacer1Car</td>
+<td><code>Objects/Enemies/CopRacerCar1</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_CopRacer2Car</td>
+<td><code>Objects/Enemies/CopRacerCar2</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_CopRacer3Car</td>
+<td><code>Objects/Enemies/CopRacerCar3</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_CopRacer4Car</td>
+<td><code>Objects/Enemies/CopRacerCar4</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_CopRacer5Car</td>
+<td><code>Objects/Enemies/CopRacerCar5</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_CopRacer6Car</td>
+<td><code>Objects/Enemies/CopRacerCar6</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Motobug</td>
+<td><code>Objects/Enemies/Motobug</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Spana</td>
+<td><code>Objects/Enemies/Spana</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Spina</td>
+<td><code>Objects/Enemies/Spina</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Spuna</td>
+<td><code>Objects/Enemies/Spuna</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Spona</td>
+<td><code>Objects/Enemies/Spona</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Spiny</td>
+<td><code>Objects/Enemies/Spiny</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_EggRobo</td>
+<td><code>Objects/Enemies/EggRobo</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_EggRoboGun</td>
+<td><code>Objects/Enemies/EggRoboGun</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Cameron</td>
+<td><code>Objects/Enemies/Cameron</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_CameronGun</td>
+<td><code>Objects/Enemies/CameronGun</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Klagen</td>
+<td><code>Objects/Enemies/Klagen</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Orbinaut1</td>
+<td><code>Objects/Enemies/Orbinaut1</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Orbinaut2</td>
+<td><code>Objects/Enemies/Orbinaut2</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Orbinaut3</td>
+<td><code>Objects/Enemies/Orbinaut3</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Orbinaut4</td>
+<td><code>Objects/Enemies/Orbinaut4</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Orbinaut5</td>
+<td><code>Objects/Enemies/Orbinaut5</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Orbinaut6</td>
+<td><code>Objects/Enemies/Orbinaut6</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Typhoon1</td>
+<td><code>Objects/Enemies/Typhoon1</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Typhoon2</td>
+<td><code>Objects/Enemies/Typhoon2</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Anton</td>
+<td><code>Objects/Enemies/Anton</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Aquis</td>
+<td><code>Objects/Enemies/Aquis</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Bombie</td>
+<td><code>Objects/Enemies/Bombie</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Newtron</td>
+<td><code>Objects/Enemies/Newtron</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Penguinator</td>
+<td><code>Objects/Enemies/Penguinator</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Slicer</td>
+<td><code>Objects/Enemies/Slicer</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_SnailBlaster</td>
+<td><code>Objects/Enemies/SnailBlaster</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Spikes</td>
+<td><code>Objects/Enemies/Spikes</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Asteron</td>
+<td><code>Objects/Enemies/Asteron</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Batbot</td>
+<td><code>Objects/Enemies/Batbot</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Bubbles</td>
+<td><code>Objects/Enemies/Bubbles</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Bubbles2</td>
+<td><code>Objects/Enemies/Bubbles2</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Steelion</td>
+<td><code>Objects/Enemies/Steelion</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Boo</td>
+<td><code>Objects/Enemies/Boo</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Ghost</td>
+<td><code>Objects/Enemies/Ghost</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Balkiry</td>
+<td><code>Objects/Enemies/Balkiry</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Burrobot</td>
+<td><code>Objects/Enemies/Burrobot</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Crawl</td>
+<td><code>Objects/Enemies/Crawl</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Dragonfly</td>
+<td><code>Objects/Enemies/Dragonfly</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_MadmoleBody</td>
+<td><code>Objects/Enemies/MadmoleBody</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_MadmoleBase</td>
+<td><code>Objects/Enemies/MadmoleBase</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Madmole</td>
+<td><code>Objects/Enemies/Madmole</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Manta</td>
+<td><code>Objects/Enemies/Manta</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_MushmeanieBody</td>
+<td><code>Objects/Enemies/MushmeanieBody</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_MushmeanieHat</td>
+<td><code>Objects/Enemies/MushmeanieHat</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Mushmeanie</td>
+<td><code>Objects/Enemies/Mushmeanie</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Octus</td>
+<td><code>Objects/Enemies/Octus</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Patabata</td>
+<td><code>Objects/Enemies/Patabata</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Zoomer</td>
+<td><code>Objects/Enemies/Zoomer</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Biter</td>
+<td><code>Objects/Enemies/Biter</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Crawler</td>
+<td><code>Objects/Enemies/Crawler</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Taker</td>
+<td><code>Objects/Enemies/Taker</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_E1000</td>
+<td><code>Objects/Enemies/E1000</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_E2000</td>
+<td><code>Objects/Enemies/E2000</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_BallHog</td>
+<td><code>Objects/Enemies/BallHog</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Rhinotank</td>
+<td><code>Objects/Enemies/Rhinotank</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_TechnoSqueek</td>
+<td><code>Objects/Enemies/TechnoSqueek</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_BlackLeech</td>
+<td><code>Objects/Enemies/BlackLeech</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_BlackOakSword</td>
+<td><code>Objects/Enemies/BlackOakSword</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_BlackOak</td>
+<td><code>Objects/Enemies/BlackOak</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_BlackWarriorGun1</td>
+<td><code>Objects/Enemies/BlackWarriorGun1</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_BlackWarriorGun2</td>
+<td><code>Objects/Enemies/BlackWarriorGun2</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_BlackWarrior</td>
+<td><code>Objects/Enemies/BlackWarrior</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_BlackWing</td>
+<td><code>Objects/Enemies/BlackWing</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_DarkBat</td>
+<td><code>Objects/Enemies/Dark Bat</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_DarkBat2</td>
+<td><code>Objects/Enemies/Dark Bat2</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Soldier</td>
+<td><code>Objects/Enemies/Soldier</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Soldier2</td>
+<td><code>Objects/Enemies/Soldier2</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_SoldierGun</td>
+<td><code>Objects/Enemies/SoldierGun</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_CatakillerJr</td>
+<td><code>Objects/Enemies/CatakillerJr</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Cluckoid</td>
+<td><code>Objects/Enemies/Cluckoid</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Mantis</td>
+<td><code>Objects/Enemies/Mantis</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Nebula</td>
+<td><code>Objects/Enemies/Nebula</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Roller</td>
+<td><code>Objects/Enemies/Roller</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_SheepFluff</td>
+<td><code>Objects/Enemies/SheepFluff</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Sheep</td>
+<td><code>Objects/Enemies/Sheep</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Snowy</td>
+<td><code>Objects/Enemies/Snowy</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Splats</td>
+<td><code>Objects/Enemies/Splats</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Toxomister</td>
+<td><code>Objects/Enemies/Toxomister</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Sprinkler</td>
+<td><code>Objects/Enemies/Sprinkler</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_DoomsEye</td>
+<td><code>Objects/Enemies/DoomsEye</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_HammerHammer</td>
+<td><code>Objects/Enemies/EggHammerHammer</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_HammerShield</td>
+<td><code>Objects/Enemies/EggHammerShield</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Hammer</td>
+<td><code>Objects/Enemies/EggHammer</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Witch1</td>
+<td><code>Objects/Enemies/EggWitch1</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Witch2</td>
+<td><code>Objects/Enemies/EggWitch2</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_FCannon1</td>
+<td><code>Objects/Enemies/FCannon1</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_FCannon2</td>
+<td><code>Objects/Enemies/FCannon2</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_FCannon3</td>
+<td><code>Objects/Enemies/FCannon3</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Bomber1</td>
+<td><code>Objects/Enemies/Bomber1</code></td>
+</tr>
+<tr>
+<td>Mesh_Enemy_Bomber2</td>
+<td><code>Objects/Enemies/Bomber2</code></td>
+</tr>
+<tr>
+<td>Mesh_Boss_EggMobile</td>
+<td><code>Objects/Enemies/EggMobile</code></td>
+</tr>
+<tr>
+<td>Mesh_Boss_EggMobileNega</td>
+<td><code>Objects/Enemies/EggMobileNega</code></td>
+</tr>
+<tr>
+<td>Mesh_Boss_Betamk2</td>
+<td><code>Objects/Enemies/Betamk2</code></td>
+</tr>
+<tr>
+<td>Mesh_Boss_MechaSonic</td>
+<td><code>Objects/Enemies/MechaSonic</code></td>
+</tr>
+<tr>
+<td>Mesh_Boss_MechaSonicS</td>
+<td><code>Objects/Enemies/MechaSonicS</code></td>
+</tr>
+<tr>
+<td>Mesh_Boss_RoboSonic</td>
+<td><code>Objects/Enemies/RoboSonic</code></td>
+</tr>
+<tr>
+<td>Mesh_Boss_MetalMadness</td>
+<td><code>Objects/Enemies/MetalMadness</code></td>
+</tr>
+<tr>
+<td>Mesh_Boss_MetalMadness_Tail</td>
+<td><code>Objects/Enemies/MetalMadnessTail</code></td>
+</tr>
+<tr>
+<td>Mesh_Boss_MetalMadness_Weakpoint</td>
+<td><code>Objects/Enemies/MetalMadnessWeakspot</code></td>
+</tr>
+<tr>
+<td>Mesh_Boss_MetalMadness_Hitbox</td>
+<td></td>
+</tr>
+<tr>
+<td>Mesh_Boss_EggMobile_Shield</td>
+<td><code>Objects/Shields/EggMobileShield</code></td>
+</tr>
+<tr>
+<td>Mesh_Boss_BetaRainbow</td>
+<td><code>Objects/Enemies/BetaRainbow</code></td>
+</tr>
+<tr>
+<td>MESHES_ENEMIESTOTAL</td>
+<td></td>
+</tr>
+<tr>
+<td>Mesh_Axes</td>
+<td><code>Objects/Axes</code></td>
+</tr>
+<tr>
+<td>Mesh_Breeder</td>
+<td><code>ChaoWorld/Cocoons/Breeder</code></td>
+</tr>
+<tr>
+<td>Mesh_Whistle</td>
+<td><code>ChaoWorld/BlackMarket/Whistle</code></td>
+</tr>
+<tr>
+<td>Mesh_Petter</td>
+<td><code>ChaoWorld/BlackMarket/Petter</code></td>
+</tr>
+<tr>
+<td>MESHES_TOTAL</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="button">Button</h2>
+<p>Used with input checks and control-tip functions.</p>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>BUTTON_UP</code></td>
+</tr>
+<tr>
+<td><code>BUTTON_DOWN</code></td>
+</tr>
+<tr>
+<td><code>BUTTON_LEFT</code></td>
+</tr>
+<tr>
+<td><code>BUTTON_RIGHT</code></td>
+</tr>
+<tr>
+<td><code>BUTTON_CHANGE</code></td>
+</tr>
+<tr>
+<td><code>BUTTON_JUMP</code></td>
+</tr>
+<tr>
+<td><code>BUTTON_ROLL</code></td>
+</tr>
+<tr>
+<td><code>BUTTON_DRIFT</code></td>
+</tr>
+<tr>
+<td><code>BUTTON_SKILL1</code></td>
+</tr>
+<tr>
+<td><code>BUTTON_SKILL2</code></td>
+</tr>
+<tr>
+<td><code>BUTTON_SKILL3</code></td>
+</tr>
+<tr>
+<td><code>BUTTON_SKILLX</code></td>
+</tr>
+<tr>
+<td><code>BUTTON_INTERACT</code></td>
+</tr>
+<tr>
+<td><code>BUTTON_START</code></td>
+</tr>
+<tr>
+<td><code>BUTTON_BACK</code></td>
+</tr>
+<tr>
+<td><code>BUTTON_CAM_LEFT</code></td>
+</tr>
+<tr>
+<td><code>BUTTON_CAM_RIGHT</code></td>
+</tr>
+<tr>
+<td><code>BUTTON_CAM_CENTER</code></td>
+</tr>
+<tr>
+<td><code>BUTTON_MOUSECAM_UP</code></td>
+</tr>
+<tr>
+<td><code>BUTTON_MOUSECAM_DOWN</code></td>
+</tr>
+<tr>
+<td><code>BUTTON_MOUSECAM_LEFT</code></td>
+</tr>
+<tr>
+<td><code>BUTTON_MOUSECAM_RIGHT</code></td>
+</tr>
+<tr>
+<td><code>BUTTON_MOUSECAM_ZOOMIN</code></td>
+</tr>
+<tr>
+<td><code>BUTTON_MOUSECAM_ZOOMOUT</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="playanim">PlayAnim</h2>
+<p>Animation sequence identifiers used by <code>AnimateEntity</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PLAYANIM_IDLE</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_WAIT</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_WALK</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_JOG</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_RUN</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_MACHRUN</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_SPIN</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_JUMP</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_CHARGE</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_ROLL</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_FALL</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_FALLFAST</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_FORWARD</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_UP</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_FLOAT</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_BRAKE</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_HURT</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_DEAD</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_DEADFALL</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_GRIND</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_GRINDSWITCH</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_GRINDFAST</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_SKYDIVE</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_SKYDIVEFAST</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_CARRYIDLE</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_CARRYWALK</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_CARRYJUMP</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_HOLD1</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_HOLD2</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_DRIFTL</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_DRIFTR</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_STOMP</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_LAND</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_TRANSFORM</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_TRICK</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_VEHICLE</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_BOARD</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_BOARDFALL</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_BOARDL</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_BOARDR</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_VICTORY</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_VICTORYLOOP</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_FLY</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_GLIDE</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_CLIMB</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_CLIMBIDLE</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_POSTHOM</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_POSTHOM2</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_POSTHOM3</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_THROW</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_THROW2</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_THROWAIR</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_THROWAIR2</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_KICK</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_KICK2</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_KICK3</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_KICKAIR</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_KICKAIR2</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_PUNCH1</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_PUNCH2</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_PUNCH3</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_PUNCHAIR</code></td>
+</tr>
+<tr>
+<td><code>PLAYANIM_PUNCHAIR2</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="volumetype">VolumeType</h2>
+<p>Used by <a href="../sound/">Sound</a> as the volume category. These can be used for volume parameters to determine which volume slider an added sound obeys.</p>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>VOLUMETYPE_SOUND</code></td>
+<td>1</td>
+</tr>
+<tr>
+<td><code>VOLUMETYPE_VOICE</code></td>
+<td>2</td>
+</tr>
+<tr>
+<td><code>VOLUMETYPE_MUSIC</code></td>
+<td>3</td>
+</tr>
+<tr>
+<td><code>VOLUMETYPE_AMBIENT</code></td>
+<td>4</td>
+</tr>
+</tbody>
+</table>
+<h2 id="bombenum">BombEnum</h2>
+<p>Identifies bomb and projectile types used by the Bomb API.</p>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>BOMB_BOX</code></td>
+</tr>
+<tr>
+<td><code>BOMB_BULLET</code></td>
+</tr>
+<tr>
+<td><code>BOMB_BULLET2</code></td>
+</tr>
+<tr>
+<td><code>BOMB_BULLET3</code></td>
+</tr>
+<tr>
+<td><code>BOMB_BULLET4</code></td>
+</tr>
+<tr>
+<td><code>BOMB_SPEAR</code></td>
+</tr>
+<tr>
+<td><code>BOMB_SPEARWATER</code></td>
+</tr>
+<tr>
+<td><code>BOMB_BOOMERANG</code></td>
+</tr>
+<tr>
+<td><code>BOMB_NOTE</code></td>
+</tr>
+<tr>
+<td><code>BOMB_BLOB</code></td>
+</tr>
+<tr>
+<td><code>BOMB_FLAME</code></td>
+</tr>
+<tr>
+<td><code>BOMB_PSYCHIC</code></td>
+</tr>
+<tr>
+<td><code>BOMB_ROCKET</code></td>
+</tr>
+<tr>
+<td><code>BOMB_TYPHOON</code></td>
+</tr>
+<tr>
+<td><code>BOMB_BUBBLES</code></td>
+</tr>
+<tr>
+<td><code>BOMB_PUNCH</code></td>
+</tr>
+<tr>
+<td><code>BOMB_PUNCHCHO</code></td>
+</tr>
+<tr>
+<td><code>BOMB_POWER</code></td>
+</tr>
+<tr>
+<td><code>BOMB_MINION</code></td>
+</tr>
+<tr>
+<td><code>BOMB_GUM</code></td>
+</tr>
+<tr>
+<td><code>BOMB_ICE</code></td>
+</tr>
+<tr>
+<td><code>BOMB_SHOCK</code></td>
+</tr>
+<tr>
+<td><code>BOMB_CHEESE</code></td>
+</tr>
+<tr>
+<td><code>BOMB_FROGGY</code></td>
+</tr>
+<tr>
+<td><code>BOMB_CANNONSHOT</code></td>
+</tr>
+<tr>
+<td><code>BOMB_HANDBLADE</code></td>
+</tr>
+<tr>
+<td><code>BOMB_RING</code></td>
+</tr>
+<tr>
+<td><code>BOMB_HEART</code></td>
+</tr>
+<tr>
+<td><code>BOMB_NULLIFY</code></td>
+</tr>
+<tr>
+<td><code>BOMB_HIJACK</code></td>
+</tr>
+<tr>
+<td><code>BOMB_FLOWER</code></td>
+</tr>
+<tr>
+<td><code>BOMB_FLOWER2</code></td>
+</tr>
+<tr>
+<td><code>BOMB_FLOWER3</code></td>
+</tr>
+<tr>
+<td><code>BOMB_BOMB</code></td>
+</tr>
+<tr>
+<td><code>BOMB_BLADE</code></td>
+</tr>
+<tr>
+<td><code>BOMB_SHOT</code></td>
+</tr>
+<tr>
+<td><code>BOMB_CURSE</code></td>
+</tr>
+<tr>
+<td><code>BOMB_DART</code></td>
+</tr>
+<tr>
+<td><code>BOMB_EXPLOSIVE</code></td>
+</tr>
+<tr>
+<td><code>BOMB_BEAM</code></td>
+</tr>
+<tr>
+<td><code>BOMB_WIND</code></td>
+</tr>
+<tr>
+<td><code>BOMB_FIREBALL</code></td>
+</tr>
+<tr>
+<td><code>BOMB_BIGBOMB</code></td>
+</tr>
+<tr>
+<td><code>BOMB_KNIFE</code></td>
+</tr>
+<tr>
+<td><code>BOMB_HURRICANE</code></td>
+</tr>
+<tr>
+<td><code>BOMB_TIRE</code></td>
+</tr>
+<tr>
+<td><code>BOMB_LEAF</code></td>
+</tr>
+<tr>
+<td><code>BOMB_ORB</code></td>
+</tr>
+<tr>
+<td><code>BOMB_GEAR</code></td>
+</tr>
+<tr>
+<td><code>BOMB_ROCK</code></td>
+</tr>
+<tr>
+<td><code>BOMB_JUSTICE</code></td>
+</tr>
+<tr>
+<td><code>BOMB_HOOKSHOT</code></td>
+</tr>
+<tr>
+<td><code>BOMB_CUBETRAIL</code></td>
+</tr>
+<tr>
+<td><code>BOMB_BELLYFLOP</code></td>
+</tr>
+<tr>
+<td><code>BOMB_FLAMETHROW</code></td>
+</tr>
+<tr>
+<td><code>BOMB_LAUNCH</code></td>
+</tr>
+<tr>
+<td><code>BOMB_MINIMISSILE</code></td>
+</tr>
+<tr>
+<td><code>BOMB_STAB</code></td>
+</tr>
+<tr>
+<td><code>BOMB_STAB2</code></td>
+</tr>
+<tr>
+<td><code>BOMB_LASER</code></td>
+</tr>
+<tr>
+<td><code>BOMB_CORK</code></td>
+</tr>
+<tr>
+<td><code>BOMB_REINFORCE</code></td>
+</tr>
+<tr>
+<td><code>BOMBS_TOTAL</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="actions">Actions</h2>
+<p>This is used for player actions.</p>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ACTION_DEBUG</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_CHAORACE</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_VICTORY</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_COMMON</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_JUMP</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_HOP</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_LAND</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_FALL</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_JUMPFALL</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_CHARGE</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_ROLL</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_DRIFT</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_UP</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_FWD</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_PANEL</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_PANEL2</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_PANEL3</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_JUMPDASH</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_HOMING</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_FLY</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_GLIDE</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_DOUBLEJUMP</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_DOUBLEJUMPS</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_LEVITATE</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_STOMP</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_HURT</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_DIE</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_FLOAT</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_SLOWGLIDE</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_SPRINT</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_GRIND</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_CLIMB</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_WALLRUN</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_BUMPED</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_HOVER</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_GRABBED</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_THROW</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_LIGHTDASH</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_SHOOT</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_PUNCH</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_THRUST</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_SWIPE</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_UPPERCUT</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_CLAW</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_FULLFALL</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_FLUTTER</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_BUOY</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_PSYCHO</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_TURN</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_SOAR</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_SOARFLAP</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_CARRY</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_DIVE</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_SLEET</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_CANNON</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_CANNON2</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_CANNON3</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_SPIRIT</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_EMP</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_CYMBAL</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_CARRYJUMP</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_CARRYTHROWN</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_SHAKETREE</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_HOLD</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_HOLD2</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_BOARD</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_BOARDJUMP</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_BOARDDRIFT</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_BOARDFALL</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_BOARDTRICK</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_TRANSFORM</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_RIVALDIE</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_GATLING</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_SHOOTHOVER</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_SKYDIVE</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_GLIDER</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_CAR</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_CARFALL</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_CARDRIFT</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_CARTRICK</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_FREEZE</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_PSYCHOED</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_HOOKSHOT</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_SINK</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_BELLYFLOP</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_PUDDLE</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_VICTORYHOLD</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_TORNADO</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_TRICK</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_POSTHOM</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_LIGHTATTACK</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_ANIMTEST</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_DEMODASH</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_STAB</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_SCREWKICK</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_SPREAD</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_DIEHURT</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_BLAZETRICK</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_MOVE</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_FREEFLIGHT</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_FLYDRIFT</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_LONGJUMP</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_SLEUTH</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_HIGHJUMP</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_SLAM</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_CHARGEPUNCH</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_LONGPUNCH</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_SUMMON</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_HIJACK</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTION_VACUUM</td>
+<td></td>
+</tr>
+<tr>
+<td>ACTIONS_TOTAL</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "../..", "features": ["content.code.select", "content.code.annotate", "content.code.copy", "navigation.sections", "navigation.tabs", "navigation.tabs.sticky", "toc.integrate", "content.tooltips"], "search": "../../assets/javascripts/workers/search.6ce7567c.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"alias": true, "provider": "mike"}}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.83f73b43.min.js"></script>
+      
+        <script src="https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js"></script>
+      
+        <script src="../../javascripts/tablesort.js"></script>
+      
+    
+  </body>
+</html>
