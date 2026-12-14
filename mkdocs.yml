@@ -68,6 +68,8 @@ nav:
           - "Interface Index": Theme/Interface.md
           - "Sound Index": Theme/Sound.md
   - Stage:
+      - "Guide":
+          - "Migrating": Stage/migrating.md
       - "File Reference":
           - "Media": Stage/media.md
   - AngelScript:
