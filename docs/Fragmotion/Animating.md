@@ -41,7 +41,7 @@ Pressing right click allows you to rotate the camera, if you right click in midd
 If you right click the outside however it will rotate in a different way, kind of like a plane rotates.
 If you middle click the screen you are able to move around when dragging your mouse.
 
-![The field.](img/A1.png)
+![The field.](img/A1.webp)
 
 - Right click to Rotate
 - Middle Click to Move
@@ -49,7 +49,7 @@ If you middle click the screen you are able to move around when dragging your mo
 
 ### 1.1: Camera Angles
 
-![The tooltips at the top, camera angles are highlighted. ](img/A2.png)
+![The tooltips at the top, camera angles are highlighted. ](img/A2.webp)
 
 The following buttons control Camera Angles.
 
@@ -70,13 +70,13 @@ Now that you know these common buttons, let's open a character!
 
 If you want to edit a character, File > Open > Sonic World DX > Data > Characters > 3 letter name > Model > model.b3d.
 
-![Open a file](img/A51.png) ![SWDX Folder.](img/A52.png) ![Data folder](img/A53.png)
-![Characters subfolder](img/A54.png) ![Sha (Shadow) subfolder.](img/A55.png) ![The model should now appear in the "Field".](img/A56.png)
+![Open a file](img/A51.webp) ![SWDX Folder.](img/A52.webp) ![Data folder](img/A53.webp)
+![Characters subfolder](img/A54.webp) ![Sha (Shadow) subfolder.](img/A55.webp) ![The model should now appear in the "Field".](img/A56.webp)
 
 So here we've opened Shadow the Hedgehog.
 The character will be blacked out if using a model from SWDX.
 
-![The viewport after import](img/A3.png)
+![The viewport after import](img/A3.webp)
 
 - B3D Files are a "lossy" format used by Blitz3D, i.e SWDX.
 - You can also open FBX 2009, OBJ, DAE, and UGH files among many others
@@ -90,23 +90,23 @@ The character will be blacked out if using a model from SWDX.
 On the right, there's a section called ![](icons/model.ico)"Model". Click on that.
 You'll see the ![](icons/meshfolder.ico) Mesh, ![](icons/smoothfolder.ico)Smoothing Groups, ![](icons/texfolde.ico)Textures, and ![](icons/materialfolder.ico)Materials menu.
 
-![Model tab.](img/A4.png)
+![Model tab.](img/A4.webp)
 
 You can expand Materials with the little plus button to the left, and a material object the same way.
 Click on a grey box.
 
-![Materials panel.](img/A5.png)
-![The second texture in the material list](img/A6.png)
+![Materials panel.](img/A5.webp)
+![The second texture in the material list](img/A6.webp)
 
 Example of Materials
 
-![Materials Example](img/A7.png)
+![Materials Example](img/A7.webp)
 
 Under properties you will see `Texture Layer` and `Type`. Select `Bump-map` under the type. Your material will change from a ![LIGHT grey box](icons/alphamap.ico "Alpha Map") to a ![3D grey box](icons/bumpmap.ico "Bump Map"). You should see some color on the model now!
 
-![Texture layer properties](img/A9.png)
-![The texture layers](img/A10.png)
-![The model with fur visible](img/A11.png)
+![Texture layer properties](img/A9.webp)
+![The texture layers](img/A10.webp)
+![The model with fur visible](img/A11.webp)
 
 - Bump Maps are not supported in Blitz3D. This will just let you see the model without the RefMaps. They will automatically be converted back into alpha maps on export, which is intended.
 
@@ -116,18 +116,18 @@ Now that we can see our character, let's set up our Interface, and Tools!
 
 Let's go to the "Tools" menu, and select ![Show tree](icons/treeview.ico "Show Tree")
 
-![The tree view location.](img/A14.png)
+![The tree view location.](img/A14.webp)
 
 For now you can select "Hide" since we aren't using the Tools
 
-![Scroll down in the tree menu to find "Hide".](img/A15.png)
+![Scroll down in the tree menu to find "Hide".](img/A15.webp)
 
 While were here you can grab the "PADDED" bar that's grey, and drag the tool menu to the far left of your screen to expand your view of it, and make the workspace easier to use. You are able to drag any workspace to any location on your screen, but for the purposes of this tutorial I use the left side for "TOOLS"
 
 Feel free to customize it to your liking.
 
-![The padder bar for the tools window, to allow docking and undocking.](img/A16.png)
-![A customized viewport.](img/A17.png)
+![The padder bar for the tools window, to allow docking and undocking.](img/A16.webp)
+![A customized viewport.](img/A17.webp)
 
 - We setup our Tool Tree
 - Selected Hide so we don't activate anything
@@ -138,15 +138,15 @@ Feel free to customize it to your liking.
 Let's move on to something, more interesting.
 You can click on the Animations tab to view animations.
 
-![Animations tab is where we found the Models tab earlier.](img/A18.png)
+![Animations tab is where we found the Models tab earlier.](img/A18.webp)
 
 There is an animation player on the bottom of the screen. It will play the animation forward, backward, or frame-by-frame, a frame being a single image.
 
-![The animation player toolbar, at the bottom of the window.](img/A19.png)
+![The animation player toolbar, at the bottom of the window.](img/A19.webp)
 
 Example here, of Frame 8 of Shadow walking.
 
-![Image 8 of Shadow walking.](img/A20.png)
+![Image 8 of Shadow walking.](img/A20.webp)
 
 - The GREEN box is the frame where where the animation playback starts
 - WHITE is your current frame
@@ -155,14 +155,14 @@ Example here, of Frame 8 of Shadow walking.
 
 So at the top ![Skull](icons/skeleton.ico "Show Skeleton")
 
-![Shadow's skeleton](img/A22.png)
+![Shadow's skeleton](img/A22.webp)
 
 If you click on any of the parts of the skeleton, say the neck, you'll see a red dot, which is the bone they define as "NECK" in your "FIELD", it has some green tree branches. Everything above shadows neck should be selected.
 These are all of the bones attached to the Neck.
 So when Shadows Neck moves, these bones move with it.
 You can see that when you play the animation.
 
-![The viewport with the "neck" selected.](img/A25.png)
+![The viewport with the "neck" selected.](img/A25.webp)
 
 - You have a Media player that can control the "Animation"
 - WHITE box shows the CURRENT image
@@ -180,13 +180,13 @@ Let's go back to Tools. If you scroll down you'll see ![](icons/toolcategory.ico
 This is how we are going to modify our animations, or even create new ones
 You will click on ![](icons/widget.ico)"Skeletal Anim Widget".
 
-![Scroll down in the Tool Tree to find Skeletal Anim Widget, normally at the bottom right of the screen. I have moved mine to the left for this tutorial.](img/A26.png)
+![Scroll down in the Tool Tree to find Skeletal Anim Widget, normally at the bottom right of the screen. I have moved mine to the left for this tutorial.](img/A26.webp)
 
 This circle will show up, you can drag it by left clicking the transparent area.
 So you're able to move it out of the work space as I have here.
 You have 6 tools on this "Widget"
 
-![The Skeletal Animation Widget.](img/A27.png)
+![The Skeletal Animation Widget.](img/A27.webp)
 
 | Tool                                           | Description                                                                 |
 | ---------------------------------------------- | --------------------------------------------------------------------------- |
@@ -199,15 +199,15 @@ You have 6 tools on this "Widget"
 ===   "![](icons/bone.ico "Select bone") Select bone"
     Click a bone to select it.
 
-    ![The Skeletal Animation Widget.](img/A27.png)
+    ![The Skeletal Animation Widget.](img/A27.webp)
 ===   "![](icons/translate.ico "Translate bone") Translate"
     Drag (hold left click) to move a selected bone for that frame.
 
-    ![The Circle with an Arrow moving towards the right is the translate tool.](img/A28.png)
+    ![The Circle with an Arrow moving towards the right is the translate tool.](img/A28.webp)
 ===   "![](icons/rotate.ico "Rotate bone") Rotate"
     The "Rotate" tool, allows you to rotate a bone.
 
-    ![Rotated neck](img/A29.png)
+    ![Rotated neck](img/A29.webp)
 
     If you can't rotate in the way you'd like, try ![](icons/rotatelocal.ico "Rotate bone local")
 
@@ -215,15 +215,15 @@ You have 6 tools on this "Widget"
     The "scale key" tool allows you to change the size of an object!
     Currently our directions are unlocked so when testing this out you may be confused as to why it's so wonky.
 
-    ![We now select the two circles one smaller, and one larger, this is the SCALE tool which let's you size things to be larger, or smaller.](img/A30.png)
+    ![We now select the two circles one smaller, and one larger, this is the SCALE tool which let's you size things to be larger, or smaller.](img/A30.webp)
 
 See these colors, they represent your X, Y, Z which are your Cardinal Directions.
 
-![The axes.](img/A31.png)
+![The axes.](img/A31.webp)
 
 Select the ![Show Axis](icons/showaxis.ico "Show Axis") tool at the top of your screen, and colorful lines will show up representing X, Y, Z axes. The lines correspond to the axis on the widget.
 
-![Top of your screen to the right of the Skull and Crossbones. Left-click the very odd looking Lines to visually see your Axis on screen.](img/A32.png)
+![Top of your screen to the right of the Skull and Crossbones. Left-click the very odd looking Lines to visually see your Axis on screen.](img/A32.webp)
 
 Mousing over the colors on your triangle you can see we have of course X Y Z, and it says "restrict" which means movement of said object will only occur on those "Axis"
 The yellow represents "Free" movement in any direction then the other colors are essential diagnal movement.
@@ -232,11 +232,11 @@ When animating in SWDX we usually use Red, Blue, and Green. Yellow itself isn't 
 NOW everytime you swap tools it will remember the LAST used color you've chosen
 for that tool. I've locked translate(movement). Now I'm going to move shadows nose on the Y axis as an example then swap to rotate.
 
-![Selecting any piece of the pie will lock your directions on one of the Axis, whether it's X,Y, or Z.](img/A33.png)
+![Selecting any piece of the pie will lock your directions on one of the Axis, whether it's X,Y, or Z.](img/A33.webp)
 You can see that when swapping to Rotate, it reverts to Yellow, free movement.
 Your previous tools XYZ restriction does not transfer to a new tool.
 However when swapping back your tools will remember their last used restriction.
-![Swapping between tools does not transfer your pie selection, but previously used tools do remember what pie they had selected.](img/A34.png)
+![Swapping between tools does not transfer your pie selection, but previously used tools do remember what pie they had selected.](img/A34.webp)
 
 ### 3.3: Tool Properties
 
@@ -250,9 +250,9 @@ You can ignore your XYZ coordinate, these are used in more advanced placement op
 Applyto allows you to select where an Frame edit you make goes
 You can open it's dropdown menu. Current frame is the frame currently viewed, frames before is everything before your frame inclusive, after is everything after the fame inclusive. Loop will be any frames within the red and green range in the player. Then All frames is every frame, this is useful for when you want a characters eyes to always be open, you just make the edit on "All frames".
 
-![](img/A36.png)
+![](img/A36.webp)
 
-![Below your tools menu, is another properies menu which will show you the TOOL properties described above. I move my tools to the left side of the screen so this can be more visible as they become very small when all stacked together with the other menus.](img/A35.png)
+![Below your tools menu, is another properies menu which will show you the TOOL properties described above. I move my tools to the left side of the screen so this can be more visible as they become very small when all stacked together with the other menus.](img/A35.webp)
 
 The last real property that matters is AffectChildren, and a property called Uniform which isn't shown here.
 
@@ -277,21 +277,21 @@ For this we go back to the "Keyframe Editor" by double clicking your animation.
 You'll see a Red Line, it's currently on frame 1 for me or column 1
 On the left you'll see these green boxes that represent rotation, translation, and scale which we messed around with earlier. Anything I do to this frame will create a new yellow bubble on column 1 beside rotation, translation, or scale besides whatever bone I have selected.
 
-![The red line defines the current frame.](img/A37.png)
+![The red line defines the current frame.](img/A37.webp)
 
 I've used right-click + Hold, and Drag to make a box around ALL of these bubbles, then I'm going to delete them using my DEL key on the keyboard. Any bubble that is BLUE is selected. Now I'm going to press play, and my neck no longer moves between "Images"!
 
-![Note: That I am modifying the NECK bone, there are only 3 possible bubbles in the NECK column. I delete them all for this tutorial across the row, and keep the bubbles on frame one.](img/A38.png)
+![Note: That I am modifying the NECK bone, there are only 3 possible bubbles in the NECK column. I delete them all for this tutorial across the row, and keep the bubbles on frame one.](img/A38.webp)
 
-![I modified Shadows nose in a previous animation so I can see that even without his neck moving the nose still moves when playing the animation.](img/A39.png)
+![I modified Shadows nose in a previous animation so I can see that even without his neck moving the nose still moves when playing the animation.](img/A39.webp)
 Image two the head no longer flips back, but his nose does plop back down.
 
 Let's make shadows head fully rotate for some nightmare fuel!
-![](img/A40.png)
+![](img/A40.webp)
 
 I'm going to move to the last frame with my red line, by left clicking on the number bar at the top of the screen, you can also move frames with the arrows at the bottom of the play bar, or by dragging the little bar on the timeline.
 
-![I moved to the final frame without placing any new bubbles, then placed three bubbles each in the movement slots. That essentialy loops the animation. Tip for all you screen readers out there. My frame one, and final frame are now the same.](img/A41.png)
+![I moved to the final frame without placing any new bubbles, then placed three bubbles each in the movement slots. That essentialy loops the animation. Tip for all you screen readers out there. My frame one, and final frame are now the same.](img/A41.webp)
 
 Let's finally learn more about the Keyframe Editor.
 We call the Yellow Bubbles, Keyframes.
@@ -303,22 +303,22 @@ via left clicking empty space.
 There are also two double arrows, the one without red lines let you slide individual bubbles.
 The one with red lines, moves all of your bubbles.
 
-![So after the movement tools, you'll see the arrows, and keys as descibed above. We learned about a lot of this earlier on.](img/A42.png)
+![So after the movement tools, you'll see the arrows, and keys as descibed above. We learned about a lot of this earlier on.](img/A42.webp)
 
 ### 4.1: Finally Animating
 
 So here I've created some bubbles on the final frame using the red dot Key.
 I'm going to click the double arrow WITHOUT the red sides. We're swapping over to this mode so we don't keep making bubbles.
 
-![](img/A43.png)
+![](img/A43.webp)
 
 Now we move to frame nine of our idle.
 
-![We duplicated frame one on the final frame, and now we're moving to frame nine which is the middle of our animation to rotate shadows head so we can get some real rotation going.](img/A44.png)
+![We duplicated frame one on the final frame, and now we're moving to frame nine which is the middle of our animation to rotate shadows head so we can get some real rotation going.](img/A44.webp)
 
 Here you can see I have moved shadows head on this frame, a bubble has shown up under the ninth frame of the keyframe editor in the rotation section.
 
-![The frame moves by itself because of interpolation, the program creates invisible bubbles that are predicting shadows head movement based on our first, and last frame.](img/A45.png)
+![The frame moves by itself because of interpolation, the program creates invisible bubbles that are predicting shadows head movement based on our first, and last frame.](img/A45.webp)
 
 You'll notice that the frame is moving by itself without you actually creating any new keyframes as we move along the frames,this is called interpolation. The program determines the path of the characters where all these bubbles are empty. It essentially fills in the blanks for you!
 
@@ -326,7 +326,7 @@ You'll notice that the frame is moving by itself without you actually creating a
 
 This doesn't quite get the head to rotate, but it does show how keyframes work. These are the basic essentials needed to animate in fragmotion, for a full rotation we're going to move to the middle of frame nine, and seventeen. I've gone ahead and rotated Shadows head creating a new keyframe.
 
-![We move to the middle of the center frame, and the final frame to rotate shadows head a little bit more, which completes the rotation instead of half cocking it.](img/A47.png)
+![We move to the middle of the center frame, and the final frame to rotate shadows head a little bit more, which completes the rotation instead of half cocking it.](img/A47.webp)
 
 Now the animation has filled itself out!
 
@@ -340,7 +340,7 @@ Now the animation has filled itself out!
 
 - If you want to rotate a character in a circle, please try, and use their Hips!
 
-![](img/A49.png)
+![](img/A49.webp)
 
 This is how animating works in fragmotion! It's super easy, and simple to do :)
 

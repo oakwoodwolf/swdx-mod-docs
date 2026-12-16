@@ -25,7 +25,7 @@ Self-explanatory for some, complicated for others.
 - Scroll down to the files section, there is usually one.
 - If there is more than one, download the one you want. Usually this is multiple versions. Get the most recent! (usually at the top)
 
-![The Files Section](img/files.png)
+![The Files Section](img/files.webp)
 
 - Save it anywhere, ideally away from the Mods folder for organisation reasons.
 
@@ -34,7 +34,7 @@ Self-explanatory for some, complicated for others.
 - Using the extracting software (I'll use WinRar), open the downloaded file.
 - If all you see is a folder with the name of the mod, simply drag that folder and drop it into your Sonic World DX `Mods` folder.
 
-![WinRar View](img/winrar.png)
+![WinRar View](img/winrar.webp)
 
 - If the first thing you see when opening the archive is multiple folders and a settings.xml, Create a folder in the Sonic World DX `Mods` folder, then drag all of the contents into the created folder.
 
@@ -67,8 +67,8 @@ You can add a folder between the quotes if you want your Themes to be stored in 
 - Go into the Themes menu.
 - Press Skill 2 (The key/button labelled "Custom") to switch to the Custom Themes tab.
 - Your theme should be visible. Select it, then exit out of the options menu for changes to take effect.
-![The Custom Themes Menu](img/optionscustom.png)
+![The Custom Themes Menu](img/optionscustom.webp)
 
 Your modded theme is now installed and ready to use!
 
-![Mario Theme Menu](img/mariotheme.png){ align=left } ![Mario Theme HUD](img/mariotheme2.png){ align=right }
+![Mario Theme Menu](img/mariotheme.webp){ align=left } ![Mario Theme HUD](img/mariotheme2.webp){ align=right }

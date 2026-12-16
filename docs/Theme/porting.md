@@ -1,5 +1,7 @@
 # Porting
 
+**NOTE: THIS IS NOW MOSTLY OBSOLETE. LEGACY THEMES AND SAGE DEMO THEMES ARE NOW AUTOMATICALLY CONVERTED BY THE GAME.**
+
 Themes in Sonic World DX are comprehensive, allowing you to modify almost every sound and interface element in the game. In Sonic World R10 and earlier, themes are much simpler, only altering the buttons, backgrounds, logo and music.  
 
 They will not work in Sonic World DX without changes, as the file format is different, so you will need to "port" it to DX. This page focuses on how exactly you can do that.
@@ -93,6 +95,6 @@ Now time to test the theme!
 - Select the theme in the custom themes menu.
 - The theme should be working perfectly!
 
-![Ported Theme Intro](img/port0.png){ align=left } ![Ported Theme Menu](img/port1.png){ align=right }
+![Ported Theme Intro](img/port0.webp){ align=left } ![Ported Theme Menu](img/port1.webp){ align=right }
 
 As so few files are modified, you may want to modify more files. You can see how to do this via Creation.

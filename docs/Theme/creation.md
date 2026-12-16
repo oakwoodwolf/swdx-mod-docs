@@ -50,36 +50,36 @@ The only difficult elements are those that are ones that are multiple elements i
 
 - Open the text in Photopea, i will be opening `ProjectText.psd`, which will be saved as `Text.png`. It should look something like this:
 
-![Photopea Overview](img/pea0.png)
+![Photopea Overview](img/pea0.webp)
 
 - On the layers tab in the bottom-right, select all the text layers (the t with a square) using Click + Shift-Left Click
 
-![Selected Layers](img/pea1.png)
+![Selected Layers](img/pea1.webp)
 
 - Select the type tool (Press T). You should see the current font on the top left.
 
-![Type Tool](img/pea2.png)
+![Type Tool](img/pea2.webp)
 
 - Choose a font you'd like. You can even import your own font in `.ttf` and `.otf` format. I'll choose SF Wonder Comic Bold, as it's distinct enough. 
 
 - The font is still hard to see, so we need to add effects.
 - Right click a single text layer, and select `Blending Options`. Mess around with these until you get a satisfactory result, then press Ok.
 
-![Styled Letter](img/pea3.png)
+![Styled Letter](img/pea3.webp)
 
 - Now that you got one letter looking like the other, Right click that layer, go to `Layer Style/Copy`
 - Select the rest of the text layers, right click one of them and then select `Layer Style/Paste`
 - I'm happy with this, so I'll save the file with the same name with the `project` prefix removed. 
 
-![Finished file](img/Text.png)
+![Finished file](img/Text.webp)
 
 Here is how the text looks once it is saved in the Theme's Interface folder.
 
-![Finished file](img/FinalFont.png)
+![Finished file](img/FinalFont.webp)
 
 Mix that with modifying more elements and it'll start looking proper!
 
-![That stupid Dolphin theme](img/modtheme.png)
+![That stupid Dolphin theme](img/modtheme.webp)
 
 ### 3. Creating Sound Elements
 
