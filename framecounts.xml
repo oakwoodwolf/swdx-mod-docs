@@ -1,0 +1,66 @@
+<char>
+	<folder is="anims/"/>
+	<anim1  path="01-Idle" framecount="17"/> <!--  ANIMATION_IDLE	-->
+	<anim2  path="02-Wait" framecount="70"/> <!--ANIMATION_WAIT		-->
+	<anim3  path="03-Walk" framecount="17"/> <!--ANIMATION_WALK		-->
+	<anim4  path="04-Jog" framecount="17"/> <!--ANIMATION_JOG		-->
+	<anim5  path="05-Run" framecount="17"/> <!--ANIMATION_RUN		-->
+	<anim6  path="06-MachRun" framecount="17"/> <!--ANIMATION_MACHRUN-->
+	<anim7  path="07-Spin" framecount="9"/> <!--ANIMATION_SPIN		-->
+	<anim8  path="08-Jump" framecount="9"/> <!--ANIMATION_JUMP		-->
+	<anim9  path="09-Charge" framecount="9"/> <!--ANIMATION_CHARGE	-->	
+	<anim10 path="10-Roll" framecount="9"/> <!--ANIMATION_ROLL		-->
+	<anim11 path="11-Fall" framecount="9"/> <!--ANIMATION_FALL		-->
+	<anim12 path="12-FallFast" framecount="9"/> <!--ANIMATION_FALLFAST	-->	
+	<anim13 path="13-Forward" framecount="9"/> <!--ANIMATION_FORWARD -->
+	<anim14 path="14-Up" framecount="9"/> <!--ANIMATION_UP		-->	
+	<anim15 path="15-Float" framecount="9"/> <!--ANIMATION_FLOAT	-->	
+	<anim16 path="16-Brake" framecount="9"/> <!--ANIMATION_BRAKE	-->	
+	<anim17 path="17-Hurt" framecount="9"/> <!--ANIMATION_HURT		-->	
+	<anim18 path="18-Dead" framecount="1"/> <!--ANIMATION_DEAD	-->
+	<anim19 path="19-DeadFall" framecount="1"/> <!--ANIMATION_DEADFALL-->
+	<anim20 path="20-Grind" framecount="9"/> <!--ANIMATION_GRIND	-->	
+	<anim21 path="21-GrindSwitch" framecount="9"/> <!--ANIMATION_GRINDSWITCH-->
+	<anim22 path="22-GrindFast" framecount="9"/> <!--ANIMATION_GRINDFAST-->
+	<anim23 path="23-Skydive" framecount="9"/> <!--ANIMATION_SKYDIVE	-->	
+	<anim24 path="24-SkydiveFast" framecount="9"/> <!--ANIMATION_SKYDIVEFAST-->
+	<anim25 path="25-CarryIdle" framecount="17"/><!-- ANIMATION_CARRYIDLE-->	
+	<anim26 path="26-CarryWalk" framecount="17"/><!-- ANIMATION_CARRYWALK-->	
+	<anim27 path="27-CarryUp" framecount="9"/> <!--ANIMATION_CARRYJUMP-->
+	<anim28 path="28-Hold1" framecount="9"/> <!--ANIMATION_HOLD1	-->	
+	<anim29 path="29-JumpPanel" framecount="9"/> <!--ANIMATION_HOLD2	-->	
+	<anim30 path="30-DriftL" framecount="17"/><!-- ANIMATION_DRIFTL	-->	
+	<anim31 path="31-DriftR" framecount="17"/><!-- ANIMATION_DRIFTR	-->	
+	<anim32 path="32-Stomp" framecount="9"/> <!--ANIMATION_STOMP	-->	
+	<anim33 path="33-Land" framecount="9"/> <!--ANIMATION_LAND		-->	
+	<anim34 path="34-Transform" framecount="9"/> <!--ANIMATION_TRANSFORM-->
+	<anim35 path="35-HoopTrick" framecount="33"/><!-- ANIMATION_TRICK	-->	
+	<anim36 path="36-Vehicle" framecount="9"/> <!--ANIMATION_VEHICLE-->
+	<anim37 path="37-Board" framecount="9"/> <!--ANIMATION_BOARD	-->	
+	<anim38 path="38-BoardFall" framecount="9"/> <!--ANIMATION_BOARDFALL-->
+	<anim39 path="39-BoardL" framecount="9"/> <!--ANIMATION_BOARDL	-->	
+	<anim40 path="40-BoardR" framecount="9"/> <!--ANIMATION_BOARDR	-->	
+	<anim41 path="41-Victory" framecount="140"/> <!-- ANIMATION_VICTORY-->
+	<anim42 path="42-VictoryLoop" framecount="9"/> <!--ANIMATION_VICTORYLOO-->
+	<anim43 path="43-JA" framecount="9"/> <!--ANIMATION_FLY		-->	
+	<anim44 path="01-Idle" framecount="0"/> <!--ANIMATION_GLIDE	-->	
+	<anim45 path="01-Idle" framecount="0"/> <!--ANIMATION_CLIMB	-->	
+	<anim46 path="01-Idle" framecount="0"/> <!--ANIMATION_CLIMBIDLE-->	
+	<anim47 path="01-Idle" framecount="0"/><!-- ANIMATION_POSTHOM-->
+	<anim48 path="01-Idle" framecount="0"/><!-- ANIMATION_POSTHOM2-->
+	<anim49 path="01-Idle" framecount="0"/><!-- ANIMATION_POSTHOM3-->
+	<anim50 path="01-Idle" framecount="9"/> <!--ANIMATION_THROW	-->
+	<anim51 path="01-Idle" framecount="9"/> <!--ANIMATION_THROW2	-->	
+	<anim52 path="01-Idle" framecount="9"/> <!--ANIMATION_THROWAIR-->
+	<anim53 path="01-Idle" framecount="0"/> <!--ANIMATION_THROWAIR2-->
+	<anim54 path="46-SpiralLemur" framecount="0"/><!-- ANIMATION_KICK	-->
+	<anim55 path="01-Idle" framecount="0"/> <!--ANIMATION_KICK2	-->
+	<anim56 path="01-Idle" framecount="0"/> <!--ANIMATION_KICK3	-->	
+	<anim57 path="01-Idle" framecount="0"/> <!--ANIMATION_KICKAIR-->
+	<anim58 path="01-Idle" framecount="0"/> <!--ANIMATION_KICKAIR2-->
+	<anim59 path="44-Whip" framecount="0"/> <!--ANIMATION_PUNCH1	-->	
+	<anim60 path="01-Idle" framecount="0"/> <!--ANIMATION_PUNCH2	-->
+	<anim61 path="01-Idle" framecount="0"/> <!--ANIMATION_PUNCH3	-->
+	<anim62 path="45-AirSwing" framecount="0"/> <!--ANIMATION_PUNCHAIR-->
+	<anim63 path="01-Idle" framecount="0"/> <!--ANIMATION_PUNCHAIR2-->
+</char>

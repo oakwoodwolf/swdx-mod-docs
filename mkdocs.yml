@@ -57,6 +57,9 @@ nav:
   - Characters:
       - "Guide":
           - "Fragmotion Animation Tutorial": Fragmotion/Animating.md
+      - "File Reference":
+          - "Animations": Characters/animations.md
+          - "Bones": Characters/bones.md
   - Themes:
       - "Guide":
           - "Installing": Theme/install.md
