@@ -824,10 +824,11 @@ Used by [Sound](sound.md) as the volume category. These can be used for volume p
 
 ## BombEnum
 
-Identifies bomb and projectile types used by the Bomb API.
+Identifies bomb and projectile types used by the Bomb API. See [Bomb](bomb.md) for how to use them.
 
 | Name |
 | ---- |
+| `BOMB_HITBOX` |
 | `BOMB_BOX` |
 | `BOMB_BULLET` |
 | `BOMB_BULLET2` |
@@ -891,6 +892,8 @@ Identifies bomb and projectile types used by the Bomb API.
 | `BOMB_CORK` |
 | `BOMB_REINFORCE` |
 | `BOMBS_TOTAL` |
+
+`-1` and `-2` are used by the game for objects thrown by the player, and don't have a name.
 
 ## Actions
 

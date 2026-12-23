@@ -79,6 +79,7 @@ nav:
           - "Player": AngelScript/player.md
           - "Particle and Emitter": AngelScript/particle.md
           - "Sound": AngelScript/sound.md
+          - "Bomb": AngelScript/bomb.md
   - Music:
       - "Custom Music": Music/music.md
   - Debug:
