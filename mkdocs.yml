@@ -80,6 +80,7 @@ nav:
           - "Global Functions": AngelScript/globals.md
           - "Global Enums": AngelScript/enums.md
       - "Type Reference":
+          - "Vector and Quaternion": AngelScript/vector.md
           - "Camera": AngelScript/camera.md
           - "Player": AngelScript/player.md
           - "Particle and Emitter": AngelScript/particle.md
