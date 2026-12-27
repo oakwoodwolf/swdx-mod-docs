@@ -1,6 +1,8 @@
 # Animations
 
-Animations after VictoryLoop vary wildly per-character. Names of animations themselves do not matter, only these enum names do, so you can call them whatever you want.
+Animations after VictoryLoop vary wildly per-character. Names of animations themselves do not matter, only these enum names do for code, so you can call them whatever you want.
+
+## Everyone
 
 | AngelScript name       | Frames            | FPS | Notes                                                                            |
 | ---------------------- | ----------------- | --- | -------------------------------------------------------------------------------- |
@@ -10,10 +12,10 @@ Animations after VictoryLoop vary wildly per-character. Names of animations them
 | `PLAYANIM_JOG`         | 17                | ~   | 33 frames if skates=1. Variable speed                                            |
 | `PLAYANIM_RUN`         | 17 (33 if skates) | ~   | 33 frames if skates=1. Variable speed                                            |
 | `PLAYANIM_MACHRUN`     | 17 (33 if skates) | ~   | 33 frames if skates=1. Variable speed                                            |
-| `PLAYANIM_SPIN`        | 9                 | 60  |                                                                                  |
-| `PLAYANIM_JUMP`        | 9                 |     | 0 frames if not a non-spin character                                             |
-| `PLAYANIM_CHARGE`      | 9                 |     | 0 frames if not a non-spin character                                             |
-| `PLAYANIM_ROLL`        | 9                 |     | 0 frames if not a non-spin character                                             |
+| `PLAYANIM_SPIN`        | 9                 | 60  | Used for slides and cannons even if character is non-spin                        |
+| `PLAYANIM_JUMP`        | 9 (0 if spins)    |     | 0 frames if not a non-spin character                                             |
+| `PLAYANIM_CHARGE`      | 9 (0 if spins)    |     | 0 frames if not a non-spin character                                             |
+| `PLAYANIM_ROLL`        | 9 (0 if spins)    |     | 0 frames if not a non-spin character                                             |
 | `PLAYANIM_FALL`        | 9                 | 18  |                                                                                  |
 | `PLAYANIM_FALLFAST`    | 9                 | 18  |                                                                                  |
 | `PLAYANIM_FORWARD`     | 9                 | 18  |                                                                                  |
@@ -45,28 +47,94 @@ Animations after VictoryLoop vary wildly per-character. Names of animations them
 | `PLAYANIM_BOARDL`      | 9                 | 18  |                                                                                  |
 | `PLAYANIM_BOARDR`      | 9                 | 18  |                                                                                  |
 | `PLAYANIM_VICTORY`     | 140               | 30  |                                                                                  |
-| `PLAYANIM_VICTORYLOOP` | 9                 | 10  |                                                                                  |
-| `PLAYANIM_FLY`         |                   |     |                                                                                  |
-| `PLAYANIM_GLIDE`       |                   |     |                                                                                  |
-| `PLAYANIM_CLIMB`       |                   |     |                                                                                  |
-| `PLAYANIM_CLIMBIDLE`   |                   |     |                                                                                  |
-| `PLAYANIM_POSTHOM`     |                   |     |                                                                                  |
-| `PLAYANIM_POSTHOM2`    |                   |     |                                                                                  |
-| `PLAYANIM_POSTHOM3`    |                   |     |                                                                                  |
-| `PLAYANIM_THROW`       |                   |     |                                                                                  |
-| `PLAYANIM_THROW2`      |                   |     |                                                                                  |
-| `PLAYANIM_THROWAIR`    |                   |     |                                                                                  |
-| `PLAYANIM_THROWAIR2`   |                   |     |                                                                                  |
-| `PLAYANIM_KICK`        |                   |     |                                                                                  |
-| `PLAYANIM_KICK2`       |                   |     |                                                                                  |
-| `PLAYANIM_KICK3`       |                   |     |                                                                                  |
-| `PLAYANIM_KICKAIR`     |                   |     |                                                                                  |
-| `PLAYANIM_KICKAIR2`    |                   |     |                                                                                  |
-| `PLAYANIM_PUNCH1`      |                   |     |                                                                                  |
-| `PLAYANIM_PUNCH2`      |                   |     |                                                                                  |
-| `PLAYANIM_PUNCH3`      |                   |     |                                                                                  |
-| `PLAYANIM_PUNCHAIR`    |                   |     |                                                                                  |
-| `PLAYANIM_PUNCHAIR2`   |                   |     |                                                                                  |
+| `PLAYANIM_VICTORYLOOP` | 9                 | 10  |              
+                                                                    |
+Everything after this depends on either
+- Jump Action used by mod
+- Ori the mod is based on
+- frames manually overridden in framecounts.xml
+
+## Action Specific
+### Jump Actions
+=== "Fly, Levitate, Hover"
+    | AngelScript name       | Frames            | FPS | Notes                                                                            |
+    | ---------------------- | ----------------- | --- | -------------------------------------------------------------------------------- |
+    | `PLAYANIM_FLY`         | 9                 |     | May be overwritten later by swimmers.                                            |
+=== "Glide"
+    | AngelScript name       | Frames            | FPS | Notes                                                                            |
+    | ---------------------- | ----------------- | --- | -------------------------------------------------------------------------------- |
+    | `PLAYANIM_GLIDE`       | 9                 |     |                                       |
+    | `PLAYANIM_CLIMB`       | 17                |     |  Moving while climbing                                     |
+    | `PLAYANIM_CLIMBIDLE`   | 17                |     |  Standing while climbing                                     |
+
+
+=== "Sleet, Flutter, Slowglide"
+    | AngelScript name       | Frames            | FPS | Notes                                                                            |
+    | ---------------------- | ----------------- | --- | -------------------------------------------------------------------------------- |
+    | `PLAYANIM_GLIDE`         | 9                 |     |                                       |
+=== "Soar, Dive"
+    | AngelScript name       | Frames            | FPS | Notes                                                                            |
+    | ---------------------- | ----------------- | --- | -------------------------------------------------------------------------------- |
+    | `PLAYANIM_FLY`           | 9                 |     | Soar ascending.                                            |
+    | `PLAYANIM_GLIDE`         | 9                 |     | Soar descending.                                            |
+
+
+
+### Homing Tricks
+After the jump action frames, if the jump action is set to allow homing, it expects these three animations:
+
+| AngelScript name       | Frames            | FPS | Notes                                                                            |
+| ---------------------- | ----------------- | --- | -------------------------------------------------------------------------------- |
+| `PLAYANIM_POSTHOM`     |  17               |     | Homing tricks if homing is `1`                                                   |
+| `PLAYANIM_POSTHOM2`    |  17               |     | Homing tricks if homing is `1`                                                   |
+| `PLAYANIM_POSTHOM3`    |  17               |     | Homing tricks if homing is `1`                                                   |
+
+## Character specific
+=== "Sonic"
+    | AngelScript name       | Frames            | FPS | Notes                                                                            |
+    | ---------------------- | ----------------- | --- | -------------------------------------------------------------------------------- |
+    | `PLAYANIM_KICK`        |  17               | 60 | Sonic's Grounded SpinKick                                                        |
+    | `PLAYANIM_KICKAIR`     |  9                | 24 |  Sonic's Air Boomkick. Loops                                                     |
+=== "Shadow"
+    | AngelScript name       | Frames            | FPS | Notes                                                                            |
+    | ---------------------- | ----------------- | --- | -------------------------------------------------------------------------------- |
+    | `PLAYANIM_THROWAIR`     | 9           |    30 (Air) 45 (Ground)   |  Shadow's Spear toss. Speed                                                     |
+
+
+=== "Shadow Android"
+    | AngelScript name       | Frames            | FPS | Notes                                                                            |
+    | ---------------------- | ----------------- | --- | -------------------------------------------------------------------------------- |
+
+=== "Espio"
+    | AngelScript name       | Frames            | FPS | Notes                                                                            |
+    | ---------------------- | ----------------- | --- | -------------------------------------------------------------------------------- |
+
+=== "Charmy"
+    | AngelScript name       | Frames            | FPS | Notes                                                                            |
+    | ---------------------- | ----------------- | --- | -------------------------------------------------------------------------------- |
+    | `PLAYANIM_POSTHOM2`    |  9                |     | Charmy's double jump                                                             |
+    | `PLAYANIM_POSTHOM3`    |  17               |     | Charmy's Triple Jump                                                             |
+=== "Blaze"
+    | AngelScript name       | Frames            | FPS | Notes                                                                            |
+    | ---------------------- | ----------------- | --- | -------------------------------------------------------------------------------- |
+
+=== "Metal"
+    | AngelScript name       | Frames            | FPS | Notes                                                                            |
+    | ---------------------- | ----------------- | --- | -------------------------------------------------------------------------------- |
+
+=== "Mighty"
+    | AngelScript name       | Frames            | FPS | Notes                                                                            |
+    | ---------------------- | ----------------- | --- | -------------------------------------------------------------------------------- |
+
+=== "Jet"
+    | AngelScript name       | Frames            | FPS | Notes                                                                            |
+    | ---------------------- | ----------------- | --- | -------------------------------------------------------------------------------- |
+
+=== "Gemerl"
+    | AngelScript name       | Frames            | FPS | Notes                                                                            |
+    | ---------------------- | ----------------- | --- | -------------------------------------------------------------------------------- |
+
+
 
 ## Framecounts.xml
 
